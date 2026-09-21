@@ -1,0 +1,266 @@
+{
+  "slug": "szkolenia",
+  "formId": "29",
+  "title": "szkolenia",
+  "buttonCaption": "Wyślij",
+  "fields": [
+    {
+      "name": "section_5519303",
+      "label": "DANE FIRMY BENEFICJENTA / KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165567",
+      "label": "Pełna nazwa firmy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165581",
+      "label": "Ulica i nr domu",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165592",
+      "label": "Kod pocztowy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165600",
+      "label": "Miejscowość",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165608",
+      "label": "Numer NIP",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165620",
+      "label": "Ogólny opis potrzeb",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165628",
+      "label": "Dodatkowe informacje",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_3339712",
+      "label": "DANE KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "CONTACT_NAME",
+      "label": "Imię",
+      "type": "name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_LAST_NAME",
+      "label": "Nazwisko",
+      "type": "last-name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_PHONE",
+      "label": "Telefon",
+      "type": "phone",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_EMAIL",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "section_5533142",
+      "label": "DANE OSOBY DECYZYJNEJ",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165639",
+      "label": "Imię i nazwisko osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165646",
+      "label": "Telefon do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165652",
+      "label": "E-mail do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_5751726",
+      "label": "DANE DO PROGRAMU",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167773",
+      "label": "Branża - PKD główne",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1763569107",
+      "label": "Rodzaj szkolenia",
+      "type": "checkbox",
+      "required": false,
+      "multiple": true,
+      "items": [
+        {
+          "value": "315",
+          "label": "Transformacja Energetyczna w Polsce i na Świecie"
+        },
+        {
+          "value": "317",
+          "label": "Przegląd i zrozumienie dyrektyw RED2, RED3, FITFor55, REpower EU"
+        },
+        {
+          "value": "319",
+          "label": "Ustawa o Poprawie Efektywności Energetycznej - obowiązki i korzyści"
+        },
+        {
+          "value": "321",
+          "label": "Potrzeby i zastosowanie BSE w przykładowych wdrożeniach"
+        },
+        {
+          "value": "323",
+          "label": "Wsparcie AI w procesach produkcyjnych lub innych"
+        },
+        {
+          "value": "325",
+          "label": "Programy AI jako wsparcie kadry w procesach zarządzania i decyzji"
+        },
+        {
+          "value": "327",
+          "label": "Zasadność niezależności energetycznej w wyniku produkcji wodoru z własnej instalacji"
+        },
+        {
+          "value": "329",
+          "label": "Elektrolizer - Wodór (rozwiązania, technologie, korzyści)"
+        },
+        {
+          "value": "331",
+          "label": "Programy dotacyjne dla firm"
+        },
+        {
+          "value": "333",
+          "label": "Cable Pooling"
+        },
+        {
+          "value": "335",
+          "label": "BSE dla wszelakich instalacji OZE"
+        },
+        {
+          "value": "337",
+          "label": "Mix energetyczny w Polsce - gdzie podążamy?"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167802",
+      "label": "Cel doradztwa/ekspertyzy",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168635",
+      "label": "Dotychczasowe działania w zakresie efektywności energetycznej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168657",
+      "label": "Planowany zakres doradztwa/ekspertyzy",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167820",
+      "label": "Termin realizacji usługi",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167836",
+      "label": "Załączniki (linki)",
+      "type": "string",
+      "required": false,
+      "multiple": true
+    },
+    {
+      "name": "section_6875634",
+      "label": "DANE PARTNERA SPRZEDAŻOWEGO",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166239",
+      "label": "Imię i nazwisko partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166257",
+      "label": "Nr. telefonu partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_PARTNER_EMAIL",
+      "label": "E-mail partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    }
+  ]
+}

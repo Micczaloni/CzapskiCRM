@@ -1,0 +1,698 @@
+{
+  "slug": "czyste-powietrze",
+  "formId": "17",
+  "title": "czyste-powietrze",
+  "buttonCaption": "Wyślij",
+  "fields": [
+    {
+      "name": "section_5519303",
+      "label": "DANE KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "CONTACT_NAME",
+      "label": "Imię wnioskodawcy",
+      "type": "name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_LAST_NAME",
+      "label": "Nazwisko wnioskodawcy",
+      "type": "last-name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_PHONE",
+      "label": "Telefon",
+      "type": "phone",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_EMAIL",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763562597019",
+      "label": "Pesel",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "section_3339712",
+      "label": "ADRES DO KORESPONDENCJI",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165581",
+      "label": "Ulica i nr domu",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165592",
+      "label": "Kod pocztowy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165600",
+      "label": "Miejscowość",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166479",
+      "label": "Gmina/Powiat",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166554",
+      "label": "Województwo",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166626",
+      "label": "Rodzaj własności",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "73",
+          "label": "Własność"
+        },
+        {
+          "value": "75",
+          "label": "Współwłasność"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166651",
+      "label": "Gospodarstwo jednoosobowe",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "77",
+          "label": "Tak"
+        },
+        {
+          "value": "79",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763564754788",
+      "label": "Ilość osób w gospodarstwie",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166716",
+      "label": "Ilość właścicieli",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166744",
+      "label": "Zgoda współwłaścicieli",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "81",
+          "label": "Tak"
+        },
+        {
+          "value": "83",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166789",
+      "label": "W związku małżeńskim",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "85",
+          "label": "Tak"
+        },
+        {
+          "value": "87",
+          "label": "Nie (separacja)"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166814",
+      "label": "Ustrój Majątkowy",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "89",
+          "label": "Nie dotyczy"
+        },
+        {
+          "value": "91",
+          "label": "Wspólność"
+        },
+        {
+          "value": "93",
+          "label": "Rozdzielność majątkowa"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166824",
+      "label": "Imię i nazwisko współmałżonka",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166830",
+      "label": "Adres współmałżonka",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166843",
+      "label": "Pesel współmałżonka",
+      "type": "integer",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166868",
+      "label": "Zgoda współmałżonka",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "95",
+          "label": "Tak"
+        },
+        {
+          "value": "97",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166893",
+      "label": "Pełnomocnictwo notarialne",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "99",
+          "label": "Tak"
+        },
+        {
+          "value": "101",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "section_6916287",
+      "label": "PODSTAWOWE DANE NIERUCHOMOŚCI",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763564117698",
+      "label": "Ulica",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763564147859",
+      "label": "Kod pocztowy",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763564172712",
+      "label": "Miejscowość",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763564185221",
+      "label": "Gmina/Powiat",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763564208707",
+      "label": "Województwo",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166990",
+      "label": "Rodzaj budynku",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "103",
+          "label": "Budynek mieszkalny jednorodzinny"
+        },
+        {
+          "value": "105",
+          "label": "Lokal mieszkalny wydzielony w budynku rodzinnym z wyodrębnioną księgą wieczystą"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167032",
+      "label": "Okres własności nieruchomości",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "107",
+          "label": "Własność minimum 3 lata licząc do dnia złożenia wniosku o dofinansowanie"
+        },
+        {
+          "value": "109",
+          "label": "Własność krótsza niż 3 lata licząc do dnia złożenia wniosku (spadek)"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167061",
+      "label": "Działalność gospodarcza w lokalu",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "111",
+          "label": "Tak"
+        },
+        {
+          "value": "113",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167071",
+      "label": "Na ilu m² prowadzona jest działalność gosp.",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167088",
+      "label": "Czy dom był budynkiem gospodarczym?",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "115",
+          "label": "Tak"
+        },
+        {
+          "value": "117",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167112",
+      "label": "Akt nabycia/notarialny",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "119",
+          "label": "Tak"
+        },
+        {
+          "value": "121",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167142",
+      "label": "Księga wieczysta",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "123",
+          "label": "Tak"
+        },
+        {
+          "value": "125",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167173",
+      "label": "Postępowanie spadkowe",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "127",
+          "label": "Tak"
+        },
+        {
+          "value": "129",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167180",
+      "label": "Księga wieczysta lokalu",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167189",
+      "label": "Księga wieczysta gruntu",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167198",
+      "label": "Nr. Działki",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167217",
+      "label": "Zajęcie komornicze",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "131",
+          "label": "Tak"
+        },
+        {
+          "value": "133",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167236",
+      "label": "Powierzchnia użytkowa budynku",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167258",
+      "label": "Pozwolenie na budowę wydane do 31.12.2020",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "135",
+          "label": "Tak"
+        },
+        {
+          "value": "137",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167295",
+      "label": "Czy był odbiór budynku?",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "139",
+          "label": "Tak"
+        },
+        {
+          "value": "141",
+          "label": "Nie (nie jest konieczne)"
+        },
+        {
+          "value": "143",
+          "label": "Nie (jest konieczne)"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167332",
+      "label": "Rodzaj dofinansowania",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "145",
+          "label": "Podstawowy (do 68 040 zł) ➔ Roczny dochód (135 tys. zł)"
+        },
+        {
+          "value": "147",
+          "label": "Podwyższony (do 119 070 zł) ➔ (Dochód 2250 zł gosp. wieloosobowe 3150 zł jednoosobowe)"
+        },
+        {
+          "value": "149",
+          "label": "Najwyższy (do 170 100 zł) ➔ Dochód 1300 zł gosp. wieloosobowe 1800 zł jednoosobowe, Zasiłki: stały, okresowy, rodzinny, specjalny opiekuńczy"
+        }
+      ]
+    },
+    {
+      "name": "section_1608617",
+      "label": "DOCHÓD ZA ROK 2023",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167350",
+      "label": "Rozliczenie",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "151",
+          "label": "Osobne"
+        },
+        {
+          "value": "153",
+          "label": "Wspólne"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167359",
+      "label": "PIT (dochód z rubryki podstawa obliczenia podatku)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167367",
+      "label": "Inne, np. alimenty",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167391",
+      "label": "Czy prowadzi gospodarstwo rolne?",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "155",
+          "label": "Tak"
+        },
+        {
+          "value": "157",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167454",
+      "label": "Ilość ha przeliczeniowych",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167563",
+      "label": "Z jakiego tytułu dochód?",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "159",
+          "label": "umowa o pracę"
+        },
+        {
+          "value": "161",
+          "label": "emerytura/renta"
+        },
+        {
+          "value": "163",
+          "label": "działalność gospodarcza"
+        },
+        {
+          "value": "165",
+          "label": "gospodarstwo rolne"
+        },
+        {
+          "value": "167",
+          "label": "inne"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167591",
+      "label": "Płatność podatku VAT",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "169",
+          "label": "Gotówka"
+        },
+        {
+          "value": "171",
+          "label": "Kredyt"
+        },
+        {
+          "value": "173",
+          "label": "Inne"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167600",
+      "label": "Dodatkowa dopłata do projektu/kwota (jeśli TAK)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167620",
+      "label": "Podpisany druk pełnomocnictwa (przygotowany wniosek o dochodach)",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "175",
+          "label": "Tak"
+        },
+        {
+          "value": "177",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165628",
+      "label": "Dodatkowe informacje",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_5385760",
+      "label": "DANE PARTNERA SPRZEDAŻOWEGO",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166239",
+      "label": "Imię i nazwisko partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166257",
+      "label": "Nr. telefonu partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_PARTNER_EMAIL",
+      "label": "E-mail partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    }
+  ]
+}

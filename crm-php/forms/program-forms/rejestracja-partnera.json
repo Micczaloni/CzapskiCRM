@@ -1,0 +1,117 @@
+{
+  "slug": "rejestracja-partnera",
+  "formId": "37",
+  "title": "rejestracja-partnera",
+  "buttonCaption": "Wyślij",
+  "fields": [
+    {
+      "name": "section_3339712",
+      "label": "DANE KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "CONTACT_NAME",
+      "label": "Imię",
+      "type": "name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_LAST_NAME",
+      "label": "Nazwisko",
+      "type": "last-name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_EMAIL",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167733",
+      "label": "Osoba prywatna/Firma",
+      "type": "radio",
+      "required": true,
+      "multiple": false,
+      "items": [
+        {
+          "value": "179",
+          "label": "Osoba prywatna"
+        },
+        {
+          "value": "181",
+          "label": "Firma"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165581",
+      "label": "Ulica i nr domu",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165592",
+      "label": "Kod pocztowy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165600",
+      "label": "Miejscowość",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168202",
+      "label": "REGON",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165608",
+      "label": "Numer NIP",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165567",
+      "label": "Pełna nazwa firmy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763562597019",
+      "label": "Pesel",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165620",
+      "label": "Ogólny opis potrzeb",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165628",
+      "label": "Dodatkowe informacje",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "slug": "ai",
+  "formId": "41",
+  "title": "ai",
+  "buttonCaption": "Wyślij",
+  "fields": [
+    {
+      "name": "section_5519303",
+      "label": "DANE FIRMY BENEFICJENTA / KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167733",
+      "label": "Osoba prywatna/Firma",
+      "type": "radio",
+      "required": true,
+      "multiple": false,
+      "items": [
+        {
+          "value": "179",
+          "label": "Osoba prywatna"
+        },
+        {
+          "value": "181",
+          "label": "Firma"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165581",
+      "label": "Ulica i nr domu",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165592",
+      "label": "Kod pocztowy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165600",
+      "label": "Miejscowość",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165567",
+      "label": "Pełna nazwa firmy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165608",
+      "label": "Numer NIP",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763562597019",
+      "label": "Pesel",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165620",
+      "label": "Ogólny opis potrzeb",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165628",
+      "label": "Dodatkowe informacje",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_3339712",
+      "label": "DANE KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "CONTACT_NAME",
+      "label": "Imię",
+      "type": "name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_LAST_NAME",
+      "label": "Nazwisko",
+      "type": "last-name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_PHONE",
+      "label": "Telefon",
+      "type": "phone",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_EMAIL",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "section_5533142",
+      "label": "DANE OSOBY DECYZYJNEJ",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165639",
+      "label": "Imię i nazwisko osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165646",
+      "label": "Telefon do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165652",
+      "label": "E-mail do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_5751726",
+      "label": "DANE DO PROGRAMU",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167773",
+      "label": "Branża - PKD główne",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167783",
+      "label": "Rodzaj rozwiązania lub wsparcia technologii AI",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167802",
+      "label": "Cel doradztwa/ekspertyzy",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167820",
+      "label": "Termin realizacji usługi",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167836",
+      "label": "Załączniki (linki)",
+      "type": "string",
+      "required": false,
+      "multiple": true
+    },
+    {
+      "name": "section_6875634",
+      "label": "DANE PARTNERA SPRZEDAŻOWEGO",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166239",
+      "label": "Imię i nazwisko partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166257",
+      "label": "Nr. telefonu partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_PARTNER_EMAIL",
+      "label": "E-mail partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    }
+  ]
+}

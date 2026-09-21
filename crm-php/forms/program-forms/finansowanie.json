@@ -1,0 +1,325 @@
+{
+  "slug": "finansowanie",
+  "formId": "25",
+  "title": "finansowanie",
+  "buttonCaption": "Wyślij",
+  "fields": [
+    {
+      "name": "section_5519303",
+      "label": "DANE FIRMY BENEFICJENTA / KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165567",
+      "label": "Pełna nazwa firmy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165581",
+      "label": "Ulica i nr domu",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165592",
+      "label": "Kod pocztowy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165600",
+      "label": "Miejscowość",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165608",
+      "label": "Numer NIP",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165620",
+      "label": "Ogólny opis potrzeb",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165628",
+      "label": "Dodatkowe informacje",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_3339712",
+      "label": "DANE KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "CONTACT_NAME",
+      "label": "Imię",
+      "type": "name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_LAST_NAME",
+      "label": "Nazwisko",
+      "type": "last-name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_PHONE",
+      "label": "Telefon",
+      "type": "phone",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_EMAIL",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "section_5533142",
+      "label": "DANE OSOBY DECYZYJNEJ",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165639",
+      "label": "Imię i nazwisko osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165646",
+      "label": "Telefon do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165652",
+      "label": "E-mail do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_5751726",
+      "label": "DANE DO PROGRAMU",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167880",
+      "label": "Nazwa projektu",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167773",
+      "label": "Branża - PKD główne",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171737",
+      "label": "Rok założenia",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171748",
+      "label": "Przychód za poprzedni rok / Koszty za poprzedni rok",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171768",
+      "label": "Przychód za obecny rok / Koszty za obecny rok",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171795",
+      "label": "Typ leasingu, kredytu",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "301",
+          "label": "Operacyjny"
+        },
+        {
+          "value": "303",
+          "label": "Finansowy"
+        },
+        {
+          "value": "305",
+          "label": "Zwrotny"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171848",
+      "label": "Przedmiot leasingu, kredytu, ubezpieczenia",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "307",
+          "label": "Maszyny"
+        },
+        {
+          "value": "309",
+          "label": "Nieruchomości"
+        },
+        {
+          "value": "311",
+          "label": "Sprzęt IT"
+        },
+        {
+          "value": "313",
+          "label": "Inne"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171854",
+      "label": "Komentarz (Przedmiot leasingu, kredytu, ubezpieczenia)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171861",
+      "label": "Wartość przedmiotu leasingu, kredytu, ubezpieczenia",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171867",
+      "label": "Okres leasingu, kredytu, ubezpieczenia",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171887",
+      "label": "Zobowiązanie nr 1 lub więcej (Leasing, kredyt, limit w rachunku, inne):",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171893",
+      "label": "Bank udzielający",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171901",
+      "label": "Data udzielenia leasingu, kredytu",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171909",
+      "label": "Data zakończenia umowy",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171916",
+      "label": "Rata miesięczna",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171922",
+      "label": "Kwota przyznana",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171929",
+      "label": "Kwoty do spłaty (saldo kapitału)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167836",
+      "label": "Załączniki (linki) - audyt energetyczny",
+      "type": "string",
+      "required": false,
+      "multiple": true
+    },
+    {
+      "name": "section_6875634",
+      "label": "DANE PARTNERA SPRZEDAŻOWEGO",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166239",
+      "label": "Imię i nazwisko partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166257",
+      "label": "Nr. telefonu partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_PARTNER_EMAIL",
+      "label": "E-mail partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    }
+  ]
+}

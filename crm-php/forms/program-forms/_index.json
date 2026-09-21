@@ -1,0 +1,253 @@
+{
+  "forms": [
+    {
+      "slug": "energetyka",
+      "formId": "energetyka",
+      "title": "energetyka",
+      "fieldCount": 7,
+      "sections": ["DANE KONTAKTOWE"]
+    },
+    {
+      "slug": "bse",
+      "formId": "bse",
+      "title": "bse",
+      "fieldCount": 7,
+      "sections": ["DANE KONTAKTOWE"]
+    },
+    {
+      "slug": "czyste-powietrze",
+      "formId": "17",
+      "title": "czyste-powietrze",
+      "fieldCount": 61,
+      "sections": [
+        "DANE KLIENTA",
+        "ADRES DO KORESPONDENCJI",
+        "PODSTAWOWE DANE NIERUCHOMOŚCI",
+        "DOCHÓD ZA ROK 2023",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "moj-prad",
+      "formId": "55",
+      "title": "moj-prad",
+      "fieldCount": 74,
+      "sections": [
+        "ANKIETA TECHNICZNA: ELEKTROWNIA SŁONECZNA + MAGAZYN ENERGII",
+        "DANE INWESTORA I PLANOWANEJ INWESTYCJI",
+        "Adres lokalizacji planowanej elektrowni słonecznej",
+        "PARAMETRY PLANOWANEJ INSTALACJI",
+        "UWAGA: wpięcie w gniazdo z siłą skutkuje wyłączeniem z użytkowania gniazda.",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "obrot-energia",
+      "formId": "31",
+      "title": "obrot-energia",
+      "fieldCount": 35,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "transformacja",
+      "formId": "43",
+      "title": "transformacja",
+      "fieldCount": 55,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "INFORMACJE O PRZYŁĄCZU ENERGETYCZNYM",
+        "INFORMACJE O ROCZNYM ZAPOTRZEBOWANIU NA INNE NOŚNIKI ENERGII",
+        "LOKALIZACJA INWESTYCJI BENEFICJENTA / KLIENTA",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "projekty",
+      "formId": "27",
+      "title": "projekty",
+      "fieldCount": 31,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "oze",
+      "formId": "35",
+      "title": "oze",
+      "fieldCount": 43,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "INFORMACJE O INSTALACJI OZE",
+        "INFORMACJE O PRZYŁĄCZU ENERGETYCZNYM",
+        "LOKALIZACJA INWESTYCJI",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "hub-wodorowy",
+      "formId": "1",
+      "title": "hub-wodorowy",
+      "fieldCount": 30,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "esco",
+      "formId": "23",
+      "title": "esco",
+      "fieldCount": 31,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "partnerstwo",
+      "formId": "33",
+      "title": "partnerstwo",
+      "fieldCount": 29,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "dotacje",
+      "formId": "21",
+      "title": "dotacje",
+      "fieldCount": 28,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "finansowanie",
+      "formId": "25",
+      "title": "finansowanie",
+      "fieldCount": 40,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "audyty",
+      "formId": "15",
+      "title": "audyty",
+      "fieldCount": 32,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "prawo",
+      "formId": "19",
+      "title": "prawo",
+      "fieldCount": 35,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "komponenty",
+      "formId": "39",
+      "title": "komponenty",
+      "fieldCount": 29,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "ai",
+      "formId": "41",
+      "title": "ai",
+      "fieldCount": 29,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "szkolenia",
+      "formId": "29",
+      "title": "szkolenia",
+      "fieldCount": 29,
+      "sections": [
+        "DANE FIRMY BENEFICJENTA / KLIENTA",
+        "DANE KLIENTA",
+        "DANE OSOBY DECYZYJNEJ",
+        "DANE DO PROGRAMU",
+        "DANE PARTNERA SPRZEDAŻOWEGO"
+      ]
+    },
+    {
+      "slug": "rejestracja-partnera",
+      "formId": "37",
+      "title": "rejestracja-partnera",
+      "fieldCount": 14,
+      "sections": [
+        "DANE KLIENTA"
+      ]
+    }
+  ],
+  "types": {
+    "layout": 87,
+    "name": 17,
+    "last-name": 17,
+    "phone": 16,
+    "email": 17,
+    "string": 396,
+    "radio": 63,
+    "integer": 1,
+    "checkbox": 2,
+    "list": 9
+  }
+}

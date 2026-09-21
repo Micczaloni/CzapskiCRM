@@ -1,0 +1,13 @@
+{
+    "hosts": {
+        "academy.example.com": "office@example.com",
+        "audit.example.com": "energy@example.com",
+        "consulting.example.com": "office@example.com",
+        "energy.example.com": "energy@example.com",
+        "grants.example.com": "energy@example.com",
+        "sales.example.com": "office@example.com",
+        "solar.example.com": "energy@example.com",
+        "step.example.com": "energy@example.com",
+        "tools.example.com": "office@example.com"
+    }
+}

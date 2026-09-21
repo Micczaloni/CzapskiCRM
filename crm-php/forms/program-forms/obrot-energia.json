@@ -1,0 +1,328 @@
+{
+  "slug": "obrot-energia",
+  "formId": "31",
+  "title": "obrot-energia",
+  "buttonCaption": "Wyślij",
+  "fields": [
+    {
+      "name": "section_5519303",
+      "label": "DANE FIRMY BENEFICJENTA / KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165567",
+      "label": "Pełna nazwa firmy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165581",
+      "label": "Ulica i nr domu",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165592",
+      "label": "Kod pocztowy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165600",
+      "label": "Miejscowość",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165608",
+      "label": "Numer NIP",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165620",
+      "label": "Ogólny opis potrzeb",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165628",
+      "label": "Dodatkowe informacje",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_3339712",
+      "label": "DANE KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "CONTACT_NAME",
+      "label": "Imię",
+      "type": "name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_LAST_NAME",
+      "label": "Nazwisko",
+      "type": "last-name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_PHONE",
+      "label": "Telefon",
+      "type": "phone",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_EMAIL",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "section_5533142",
+      "label": "DANE OSOBY DECYZYJNEJ",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165639",
+      "label": "Imię i nazwisko osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165646",
+      "label": "Telefon do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165652",
+      "label": "E-mail do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_5751726",
+      "label": "DANE DO PROGRAMU",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165836",
+      "label": "Roczne zużycie energii (MWh) / średnia faktura",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168282",
+      "label": "Obecny dostawca energii",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168293",
+      "label": "Data końca umowy",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168301",
+      "label": "Obecna stawka za MWh",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168346",
+      "label": "Posiada instalacje OZE",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "223",
+          "label": "Fotowoltaika"
+        },
+        {
+          "value": "225",
+          "label": "Wiatrak"
+        },
+        {
+          "value": "227",
+          "label": "Biogazownia"
+        },
+        {
+          "value": "229",
+          "label": "Kogeneracja"
+        },
+        {
+          "value": "231",
+          "label": "Inne"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168361",
+      "label": "Komentarz (Posiada instalacje OZE)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168370",
+      "label": "Ilość punktów poboru energii (PPE, liczniki)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168395",
+      "label": "Liczba załączonych faktur (12 miesięcy faktury sprzedażowej energii, 12 miesięcy faktury dystrybucyjnej)",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "233",
+          "label": "1 faktura - wystarczająca"
+        },
+        {
+          "value": "235",
+          "label": "6 faktur - dobrze"
+        },
+        {
+          "value": "237",
+          "label": "12 faktur - optymalnie"
+        },
+        {
+          "value": "239",
+          "label": "Brak"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167836",
+      "label": "Załączniki (linki)",
+      "type": "string",
+      "required": false,
+      "multiple": true
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168416",
+      "label": "Czy dane wprowadzone do systemu pochodzą od osoby decyzyjnej?",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "241",
+          "label": "Tak"
+        },
+        {
+          "value": "243",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168448",
+      "label": "Czy dane wprowadzone do systemu pochodzą od innej osoby wskazanej przez Klienta?",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "245",
+          "label": "Tak"
+        },
+        {
+          "value": "247",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168501",
+      "label": "Czy poinformowałeś rozmówcę/osobę decyzyjną, że ekspert skontaktuje się w celu doprecyzowania danych i przygotowania oferty?",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "249",
+          "label": "Tak"
+        },
+        {
+          "value": "251",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168514",
+      "label": "Komentarz (opcjonalne)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_6875634",
+      "label": "DANE PARTNERA SPRZEDAŻOWEGO",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166239",
+      "label": "Imię i nazwisko partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166257",
+      "label": "Nr. telefonu partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_PARTNER_EMAIL",
+      "label": "E-mail partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    }
+  ]
+}

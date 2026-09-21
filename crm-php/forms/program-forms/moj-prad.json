@@ -1,0 +1,808 @@
+{
+  "slug": "moj-prad",
+  "formId": "55",
+  "title": "moj-prad",
+  "buttonCaption": "Wyślij",
+  "fields": [
+    {
+      "name": "section_1739559",
+      "label": "ANKIETA TECHNICZNA: ELEKTROWNIA SŁONECZNA + MAGAZYN ENERGII",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1773321297",
+      "label": "Rodzaj planowanej instalacji",
+      "type": "checkbox",
+      "required": false,
+      "multiple": true,
+      "items": [
+        {
+          "value": "583",
+          "label": "Nowa"
+        },
+        {
+          "value": "585",
+          "label": "Rozbudowa"
+        },
+        {
+          "value": "587",
+          "label": "Dokładka (opis)"
+        },
+        {
+          "value": "589",
+          "label": "Magazyn energii"
+        },
+        {
+          "value": "591",
+          "label": "Magazyn energii z gateway"
+        },
+        {
+          "value": "593",
+          "label": "Automatyka domowa Shelly"
+        },
+        {
+          "value": "595",
+          "label": "Pstryk (umowa)"
+        },
+        {
+          "value": "597",
+          "label": "Optymalizatory (Tigo)"
+        },
+        {
+          "value": "599",
+          "label": "Mikroinwertery"
+        },
+        {
+          "value": "601",
+          "label": "Ładowarka samochodowa"
+        },
+        {
+          "value": "603",
+          "label": "Carport samochodowy"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773321370224",
+      "label": "Roczne zużycie (kWh)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167236",
+      "label": "Powierzchnia użytkowa budynku",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_3339712",
+      "label": "DANE INWESTORA I PLANOWANEJ INWESTYCJI",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165567",
+      "label": "Pełna nazwa firmy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_NAME",
+      "label": "Imię",
+      "type": "name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_LAST_NAME",
+      "label": "Nazwisko",
+      "type": "last-name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1763562597019",
+      "label": "Pesel",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165608",
+      "label": "Numer NIP",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773321530272",
+      "label": "KRS",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168202",
+      "label": "REGON",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "section_2557342",
+      "label": "Adres lokalizacji planowanej elektrowni słonecznej",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773321629160",
+      "label": "Poczta",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165592",
+      "label": "Kod pocztowy",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_PHONE",
+      "label": "Telefon",
+      "type": "phone",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_EMAIL",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773321701448",
+      "label": "Numer działki",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773321723208",
+      "label": "Obręb",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773321741432",
+      "label": "NIP",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773321752368",
+      "label": "KRS",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773321798120",
+      "label": "REGON",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "section_5253164",
+      "label": "PARAMETRY PLANOWANEJ INSTALACJI",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1773321912",
+      "label": "Lokalizacja modułów PV",
+      "type": "list",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "605",
+          "label": "Inne"
+        },
+        {
+          "value": "607",
+          "label": "Dach"
+        },
+        {
+          "value": "609",
+          "label": "Grunt"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322329",
+      "label": "Lokalizacja modułów PV (dach)",
+      "type": "list",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "611",
+          "label": "płaski"
+        },
+        {
+          "value": "613",
+          "label": "jednospadowy"
+        },
+        {
+          "value": "615",
+          "label": "dwuspadowy"
+        },
+        {
+          "value": "617",
+          "label": "czterospadowy"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322344",
+      "label": "Lokalizacja modułów PV (inne)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322420",
+      "label": "Ułożenie modułów PV",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "619",
+          "label": "Pionowe"
+        },
+        {
+          "value": "621",
+          "label": "Poziome"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322442",
+      "label": "Model/Rodzaj modułu fotowoltaicznego",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322453",
+      "label": "Ilość modułów fotowoltaicznych",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322486",
+      "label": "Łączna moc modułów",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322540",
+      "label": "Sposób prowadzenia",
+      "type": "list",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "623",
+          "label": "Wolny szacht kominowy"
+        },
+        {
+          "value": "625",
+          "label": "Po elewacji zewnętrznej"
+        },
+        {
+          "value": "627",
+          "label": "Po elewacji wewnętrznej"
+        },
+        {
+          "value": "629",
+          "label": "W gruncie"
+        },
+        {
+          "value": "631",
+          "label": "Inne"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322551",
+      "label": "Sposób prowadzenia (inne)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322572",
+      "label": "Lokalizacja falownika",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "633",
+          "label": "Wewnątrz"
+        },
+        {
+          "value": "635",
+          "label": "Na zewnątrz"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322596",
+      "label": "Typ falownika",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "637",
+          "label": "1F"
+        },
+        {
+          "value": "639",
+          "label": "3F"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322611",
+      "label": "Lokalizacja (wpisać gdzie)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322644",
+      "label": "Lokalizacja tablicy podlicznikowej i zabezpieczeń",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "641",
+          "label": "Wewnątrz"
+        },
+        {
+          "value": "643",
+          "label": "Na zewnątrz"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322664",
+      "label": "Lokalizacja (wpisać gdzie)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322703",
+      "label": "Długość przewodów: AC [falownik - miejsce przyłączenia]",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322715",
+      "label": "DC [moduły-falownik]",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322749",
+      "label": "W przypadku prowadzenia przewodu [AC/DC] w gruncie - przekop wykona",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "645",
+          "label": "Inwestor"
+        },
+        {
+          "value": "647",
+          "label": "Instalator"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322794",
+      "label": "Planowane miejsce przyłączenia falownika do sieci",
+      "type": "list",
+      "required": true,
+      "multiple": false,
+      "items": [
+        {
+          "value": "649",
+          "label": "Tablica rozdzielcza"
+        },
+        {
+          "value": "651",
+          "label": "Gniazdo siły"
+        },
+        {
+          "value": "653",
+          "label": "Inne"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322809",
+      "label": "Planowane miejsce przyłączenia falownika do sieci (inne)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322831",
+      "label": "W przypadku gniazda siłowego uzupełnić przekrój przewodów [mm2]",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322846",
+      "label": "Odległość od zabezpieczeń [m]",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773322862",
+      "label": "Wartość zabezpieczenia głównego [A]",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_4757781",
+      "label": "UWAGA: wpięcie w gniazdo z siłą skutkuje wyłączeniem z użytkowania gniazda.",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1770647173505",
+      "label": "Lokalizacja",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773324353",
+      "label": "Lokalizacja magazynu energii",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "655",
+          "label": "Wewnątrz"
+        },
+        {
+          "value": "657",
+          "label": "Na zewnątrz"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773324381",
+      "label": "Lokalizacja (wpisać gdzie)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773324400",
+      "label": "Producent magazynu energii",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773324412",
+      "label": "Moc magazynu energii",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773324454",
+      "label": "Obecne przyłącze elektryczne",
+      "type": "list",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "659",
+          "label": "Niskie napięcie 1 faza"
+        },
+        {
+          "value": "661",
+          "label": "Niskie napięcie 3 fazy"
+        },
+        {
+          "value": "663",
+          "label": "Średnie napięcie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773324466",
+      "label": "Obecna moc przyłączeniowa",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773324475",
+      "label": "Obecny operator",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773324483",
+      "label": "Rejon dystrybucji",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325397",
+      "label": "Nr PPE/Kontrahenta",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325405",
+      "label": "Nr licznika",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325448",
+      "label": "Lokalizacja licznika",
+      "type": "list",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "665",
+          "label": "W granicy działki"
+        },
+        {
+          "value": "667",
+          "label": "Na elewacji"
+        },
+        {
+          "value": "669",
+          "label": "Wewnątrz budynku"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773326258952",
+      "label": "kopia kompletnej faktury dystrybucyjnej, wyraźne zdjęcie skrzynki z bezpiecznikami, gniazda siły (link do dysku google)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325459",
+      "label": "UWAGI (OPIS)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325540",
+      "label": "Parametry dachu",
+      "type": "list",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "671",
+          "label": "Dachówka ceramiczna"
+        },
+        {
+          "value": "673",
+          "label": "Blachodachówka"
+        },
+        {
+          "value": "675",
+          "label": "Dachówka betonowa"
+        },
+        {
+          "value": "677",
+          "label": "Gont bitumiczny"
+        },
+        {
+          "value": "679",
+          "label": "Blacha trapezowa"
+        },
+        {
+          "value": "681",
+          "label": "Inne"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325551",
+      "label": "Parametry dachu (inne)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325567",
+      "label": "Średni spadek dachu w stopniach",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325576",
+      "label": "Wysokość do krawędzi dachu",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325606",
+      "label": "Konstrukcja dachu",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "683",
+          "label": "Drewniana"
+        },
+        {
+          "value": "685",
+          "label": "Metalowa"
+        },
+        {
+          "value": "687",
+          "label": "Betonowa"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325649",
+      "label": "Deskowanie",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "689",
+          "label": "Pełne"
+        },
+        {
+          "value": "691",
+          "label": "Niepełne"
+        },
+        {
+          "value": "693",
+          "label": "Brak"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325692",
+      "label": "Izolacja dachu (dotyczy dachów płaskich)",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "695",
+          "label": "Izolacja"
+        },
+        {
+          "value": "697",
+          "label": "Brak izolacji"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325706",
+      "label": "Grubość izolacji",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1773325743",
+      "label": "Budynek posiada instalację odgromową",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "699",
+          "label": "Tak"
+        },
+        {
+          "value": "701",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_DEAL_1773326235937",
+      "label": "zdjęcia połaci dachowych z oznaczeniem kierunków świata, wymiar położonej na dachu dachówki i zdjęcia (link do dysku)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_7880199",
+      "label": "DANE PARTNERA SPRZEDAŻOWEGO",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166239",
+      "label": "Imię i nazwisko partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166257",
+      "label": "Nr. telefonu partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_PARTNER_EMAIL",
+      "label": "E-mail partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    }
+  ]
+}

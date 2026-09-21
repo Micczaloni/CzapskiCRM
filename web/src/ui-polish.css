@@ -1,0 +1,386 @@
+/**
+ * CzapskiCRM — final visual polish layer (after skin-v2).
+ * Dark mode, forms, focus, motion, auth, mobile.
+ */
+
+/* —— Tokens: keep --www-* in sync with theme —— */
+html.crm-v2.crm-dark .www-inbox {
+  --www-line: #334155;
+  --www-muted: #94a3b8;
+  --www-ink: #e2e8f0;
+}
+
+/* —— Auth: white card must win over dark .crm-card —— */
+html.crm-v2.crm-dark .auth-stage-immersive__panel > .crm-card,
+html.crm-v2 .auth-stage-immersive__panel > .crm-card {
+  background: rgba(255, 255, 255, 0.97) !important;
+  border: 1px solid rgba(255, 255, 255, 0.95) !important;
+  color: #0c1222 !important;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 28px 60px rgba(0, 0, 0, 0.35) !important;
+  color-scheme: light;
+}
+html.crm-v2.crm-dark .auth-stage-immersive__panel .text-hub-ink,
+html.crm-v2.crm-dark .auth-stage-immersive__panel .crm-display {
+  color: #0c1222 !important;
+}
+html.crm-v2.crm-dark .auth-stage-immersive__panel .text-slate-500,
+html.crm-v2.crm-dark .auth-stage-immersive__panel .text-slate-600,
+html.crm-v2.crm-dark .auth-stage-immersive__panel .text-slate-700 {
+  color: #475569 !important;
+}
+/* Input/button overrides live in auth-hero.css (higher confidence for autofill). */
+
+/* Public chrome footer on immersive auth */
+.public-chrome--immersive > footer.crm-site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* —— Forms: validation + focus —— */
+.crm-input:focus-visible,
+.crm-select-trigger:focus-visible,
+.v2-quick-btn:focus-visible,
+.crm-btn-primary:focus-visible,
+.crm-btn-ghost:focus-visible,
+.lead-view-tab:focus-visible,
+.lead-stage-pill:focus-visible,
+.side-nav-link:focus-visible {
+  outline: 2px solid var(--v2-accent, #c2410c);
+  outline-offset: 2px;
+}
+
+.crm-input[aria-invalid='true'],
+.crm-input.is-invalid {
+  border-color: #e11d48 !important;
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.18) !important;
+}
+.crm-field-error {
+  margin: 0.35rem 0 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #be123c;
+  animation: crm-field-shake 0.35s var(--v2-ease, ease);
+}
+.crm-field-hint {
+  margin: 0.35rem 0 0;
+  font-size: 0.75rem;
+  color: var(--v2-muted, #64748b);
+}
+.crm-form-alert {
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 0.85rem;
+  background: #fff1f2;
+  border: 1px solid rgba(190, 18, 60, 0.2);
+  color: #9f1239;
+  font-size: 0.875rem;
+  font-weight: 600;
+  animation: crm-field-shake 0.35s var(--v2-ease, ease);
+}
+html.crm-dark .crm-form-alert {
+  background: rgba(190, 18, 60, 0.18);
+  border-color: rgba(251, 113, 133, 0.35);
+  color: #fecdd3;
+}
+html.crm-dark .crm-field-error {
+  color: #fda4af;
+}
+
+@keyframes crm-field-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-4px);
+  }
+  75% {
+    transform: translateX(4px);
+  }
+}
+
+.crm-btn-primary:disabled,
+.crm-btn-ghost:disabled,
+button:disabled.crm-btn-primary {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Password strength (register) */
+.crm-pwd-meter {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.25rem;
+  margin-top: 0.45rem;
+}
+.crm-pwd-meter span {
+  height: 0.25rem;
+  border-radius: 999px;
+  background: #e2e8f0;
+  transition: background 0.2s ease;
+}
+.crm-pwd-meter[data-level='1'] span:nth-child(1) {
+  background: #e11d48;
+}
+.crm-pwd-meter[data-level='2'] span:nth-child(-n + 2) {
+  background: #ea580c;
+}
+.crm-pwd-meter[data-level='3'] span:nth-child(-n + 3) {
+  background: #ca8a04;
+}
+.crm-pwd-meter[data-level='4'] span {
+  background: #059669;
+}
+
+/* —— Dark: leftover white panels —— */
+html.crm-v2.crm-dark .www-tools {
+  background: rgba(21, 29, 46, 0.9) !important;
+  border-color: var(--v2-line) !important;
+}
+html.crm-v2.crm-dark .www-chip {
+  background: #1e293b;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+html.crm-v2.crm-dark .kanban-col {
+  background: #151d2e !important;
+  border-color: #334155 !important;
+}
+html.crm-v2.crm-dark .drawer,
+html.crm-v2.crm-dark .deal-modal,
+html.crm-v2.crm-dark [role='dialog'].crm-card {
+  background: #151d2e !important;
+  color: var(--v2-ink) !important;
+}
+html.crm-v2.crm-dark .crm-pwd-wrap .crm-pwd-toggle {
+  color: #94a3b8;
+}
+html.crm-v2.crm-dark .page-help-panel {
+  background: #151d2e !important;
+  border-color: var(--v2-line-strong) !important;
+  color: var(--v2-ink) !important;
+}
+
+/* —— Leads split: better mobile stacking —— */
+@media (max-width: 1023px) {
+  .www-split {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .www-list-wrap.lead-board {
+    max-height: min(52vh, 28rem);
+  }
+  .www-pane {
+    min-height: 20rem;
+  }
+}
+
+/* Desktop: keep pane sticky feel */
+@media (min-width: 1024px) {
+  .www-pane {
+    position: sticky;
+    top: 0.75rem;
+    align-self: start;
+    max-height: calc(100vh - 6.5rem);
+    max-height: calc(100dvh - 6.5rem);
+    overflow: auto;
+  }
+}
+
+/* —— Topbar actions on narrow screens —— */
+@media (max-width: 640px) {
+  html.crm-v2 .crm-slim-topbar-inner {
+    gap: 0.4rem !important;
+  }
+  html.crm-v2 .v2-quick-btn span,
+  html.crm-v2 .v2-quick-btn {
+    font-size: 0.75rem;
+  }
+  .lead-workbench__filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .lead-search,
+  .lead-select {
+    width: 100%;
+    min-width: 0;
+  }
+  .lead-search {
+    flex: 1 1 100%;
+  }
+}
+
+/* —— Skeleton / loading —— */
+.v2-kpi.animate-pulse {
+  pointer-events: none;
+}
+.v2-kpi.animate-pulse .v2-kpi__label,
+.v2-kpi.animate-pulse .v2-kpi__value,
+.v2-kpi.animate-pulse .v2-kpi__hint,
+.v2-kpi.animate-pulse > div {
+  background: linear-gradient(90deg, #e2e8f0 0%, #f1f5f9 50%, #e2e8f0 100%);
+  background-size: 200% 100%;
+  animation: crm-shimmer 1.2s ease-in-out infinite;
+  border-radius: 0.4rem;
+  color: transparent !important;
+}
+html.crm-dark .v2-kpi.animate-pulse > div {
+  background: linear-gradient(90deg, #1e293b 0%, #334155 50%, #1e293b 100%) !important;
+  background-size: 200% 100% !important;
+  animation: crm-shimmer 1.2s ease-in-out infinite;
+}
+
+@keyframes crm-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+/* —— Soft page enter —— */
+.crm-app-content > .animate-fade-up {
+  animation: crm-page-in 0.38s var(--v2-ease, cubic-bezier(0.22, 1, 0.36, 1)) both;
+}
+
+/* —— Reduced motion —— */
+@media (prefers-reduced-motion: reduce) {
+  .crm-field-error,
+  .crm-form-alert,
+  .v2-kpi.animate-pulse > div,
+  .crm-app-content > .animate-fade-up,
+  .auth-stage-immersive,
+  .auth-stage-immersive__panel {
+    animation: none !important;
+  }
+  .crm-btn-primary:hover,
+  .v2-kpi:hover {
+    transform: none !important;
+  }
+}
+
+/* —— Language switcher contrast on immersive auth —— */
+.public-chrome--immersive .lang-switch,
+.public-chrome--immersive [aria-label*='Język'],
+.public-chrome--immersive [aria-label*anguage] {
+  color: #e2e8f0;
+}
+
+/* —— Empty states —— */
+.crm-empty-soft {
+  border-radius: 1rem;
+  border: 1px dashed var(--v2-line-strong, #cbd5e1);
+  background: rgba(255, 255, 255, 0.4);
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  color: var(--v2-muted, #64748b);
+}
+html.crm-dark .crm-empty-soft {
+  background: rgba(15, 23, 42, 0.5);
+  border-color: var(--v2-line-strong);
+  color: #94a3b8;
+}
+
+/* —— Dark: list wrap / row borders —— */
+html.crm-dark .www-list-wrap:not(.lead-board) {
+  background: #151d2e;
+  border-color: #334155;
+}
+html.crm-dark .www-row {
+  border-bottom-color: #1e293b;
+}
+html.crm-dark .www-list-bar {
+  background: #111827;
+  color: #94a3b8;
+}
+
+/* —— Selects in dark —— */
+html.crm-v2.crm-dark .lead-select,
+html.crm-v2.crm-dark select.crm-input {
+  background: #0f172a !important;
+  color: #e2e8f0 !important;
+  border-color: rgba(148, 163, 184, 0.24) !important;
+}
+
+/* —— Scrollbars (webkit) —— */
+html.crm-v2.crm-dark *::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+html.crm-v2.crm-dark *::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+html.crm-v2.crm-dark *::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* —— Safe area for mobile shell —— */
+@supports (padding: env(safe-area-inset-bottom)) {
+  html.crm-v2 .crm-app-content {
+    padding-bottom: calc(2.5rem + env(safe-area-inset-bottom)) !important;
+  }
+  html.crm-v2 .crm-sidenav {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* —— Dark: notifications bell + panel —— */
+html.crm-v2.crm-dark .notif-bell-btn {
+  background: rgba(15, 23, 42, 0.85) !important;
+  border-color: rgba(148, 163, 184, 0.22) !important;
+  color: #cbd5e1 !important;
+}
+html.crm-v2.crm-dark .notif-bell-btn:hover {
+  background: rgba(30, 41, 59, 0.95) !important;
+  border-color: rgba(148, 163, 184, 0.35) !important;
+  color: #f1f5f9 !important;
+}
+html.crm-v2.crm-dark .notif-bell-panel {
+  background: #151d2e !important;
+  border-color: rgba(148, 163, 184, 0.2) !important;
+  color: #e2e8f0 !important;
+}
+html.crm-v2.crm-dark .notif-bell-panel .text-slate-900,
+html.crm-v2.crm-dark .notif-bell-panel .font-semibold.text-slate-900 {
+  color: #f1f5f9 !important;
+}
+html.crm-v2.crm-dark .notif-bell-panel .border-slate-100,
+html.crm-v2.crm-dark .notif-bell-panel .border-b {
+  border-color: rgba(148, 163, 184, 0.14) !important;
+}
+
+/* —— Dark: confirm / reauth dialogs —— */
+html.crm-v2.crm-dark .crm-confirm-dialog {
+  background: #151d2e !important;
+  border-color: rgba(148, 163, 184, 0.22) !important;
+  color: #e2e8f0 !important;
+}
+html.crm-v2.crm-dark .crm-confirm-dialog .text-hub-ink {
+  color: #f1f5f9 !important;
+}
+html.crm-v2.crm-dark .crm-confirm-dialog .text-slate-600,
+html.crm-v2.crm-dark .crm-confirm-dialog .text-slate-500,
+html.crm-v2.crm-dark .crm-confirm-dialog .text-slate-700 {
+  color: #94a3b8 !important;
+}
+html.crm-v2.crm-dark .crm-confirm-dialog .bg-amber-100 {
+  background: rgba(245, 158, 11, 0.18) !important;
+  color: #fbbf24 !important;
+}
+
+/* —— Dark: calendar cells —— */
+html.crm-v2.crm-dark .bg-white\/90 {
+  background: rgba(21, 32, 51, 0.92) !important;
+}
+html.crm-v2.crm-dark .bg-slate-50\/50 {
+  background: rgba(15, 23, 42, 0.55) !important;
+}

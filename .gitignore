@@ -1,0 +1,49 @@
+# Dependencies & build
+node_modules/
+crm-php/node_modules/
+web/node_modules/
+web/dist/
+crm-php/ui/
+
+# Secrets & local runtime data
+crm-php/.env
+crm-php/.env.development
+crm-php/.env.production
+crm-php/.env.sandbox
+crm-php/.secrets.generated
+crm-php/.env.test
+# Keep only scaffolding under data/; ignore DB, keys, cache, uploads
+crm-php/data/*
+!crm-php/data/README.txt
+!crm-php/data/.htaccess
+!crm-php/data/.gitkeep
+!crm-php/data/www-sources.example.json
+*.sqlite
+*.sqlite-*
+*.sqlite-wal
+*.sqlite-shm
+crm-php/data/audit-key.bin
+crm-php/data/audit-anchors.jsonl
+crm-php/data/www-sources.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs & local dumps
+**/*.log
+.env.local
+crm-php/scripts/_qa-*-results.json
+crm-php/scripts/_qa-roles-audit.json
+crm-php/scripts/_qa-*-latest.log
+crm-php/scripts/_qa-last-results.json
+crm-php/scripts/_qa-*-out.txt
+
+# Local toolchains / archives
+_extracted/
+_tools/
+artifacts/
+*.zip

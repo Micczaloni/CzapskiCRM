@@ -1,0 +1,66 @@
+{
+  "slug": "consulting",
+  "formId": "consulting",
+  "title": "Consulting",
+  "buttonCaption": "Create lead",
+  "fields": [
+    {
+      "name": "section_contact",
+      "label": "Contact",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "CONTACT_NAME",
+      "label": "First name",
+      "type": "name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_LAST_NAME",
+      "label": "Last name",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_PHONE",
+      "label": "Phone",
+      "type": "phone",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_EMAIL",
+      "label": "Email",
+      "type": "email",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "section_brief",
+      "label": "Engagement",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165620",
+      "label": "Need / brief",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165628",
+      "label": "Notes",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    }
+  ]
+}

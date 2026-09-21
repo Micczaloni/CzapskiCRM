@@ -1,0 +1,272 @@
+{
+  "slug": "projekty",
+  "formId": "27",
+  "title": "projekty",
+  "buttonCaption": "Wyślij",
+  "fields": [
+    {
+      "name": "section_5519303",
+      "label": "DANE FIRMY BENEFICJENTA / KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165567",
+      "label": "Pełna nazwa firmy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165581",
+      "label": "Ulica i nr domu",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165592",
+      "label": "Kod pocztowy",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165600",
+      "label": "Miejscowość",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165608",
+      "label": "Numer NIP",
+      "type": "string",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165620",
+      "label": "Ogólny opis potrzeb",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165628",
+      "label": "Dodatkowe informacje",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_3339712",
+      "label": "DANE KLIENTA",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "CONTACT_NAME",
+      "label": "Imię",
+      "type": "name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_LAST_NAME",
+      "label": "Nazwisko",
+      "type": "last-name",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_PHONE",
+      "label": "Telefon",
+      "type": "phone",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "CONTACT_EMAIL",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "multiple": false
+    },
+    {
+      "name": "section_5533142",
+      "label": "DANE OSOBY DECYZYJNEJ",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165639",
+      "label": "Imię i nazwisko osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165646",
+      "label": "Telefon do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762165652",
+      "label": "E-mail do osoby decyzyjnej",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "section_5751726",
+      "label": "DANE DO PROGRAMU",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167880",
+      "label": "Nazwa projektu",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762168080",
+      "label": "Moc zainstalowana w MW",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171214",
+      "label": "Przewidywana roczna produkcja energii (MWh)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171221",
+      "label": "Opis technologii użytej w projekcie",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171243",
+      "label": "Możliwość rozbudowy lub skalowania projektu",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "277",
+          "label": "Tak"
+        },
+        {
+          "value": "279",
+          "label": "Nie"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171288",
+      "label": "Typ projektu",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "281",
+          "label": "Fotowoltaika"
+        },
+        {
+          "value": "283",
+          "label": "Energia wiatrowa"
+        },
+        {
+          "value": "285",
+          "label": "Biogaz"
+        },
+        {
+          "value": "287",
+          "label": "Inne"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171295",
+      "label": "Typ projektu (Komentarz)",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762171337",
+      "label": "Etap projektu",
+      "type": "radio",
+      "required": false,
+      "multiple": false,
+      "items": [
+        {
+          "value": "289",
+          "label": "W fazie planowania"
+        },
+        {
+          "value": "291",
+          "label": "W budowie"
+        },
+        {
+          "value": "293",
+          "label": "Ukończony"
+        }
+      ]
+    },
+    {
+      "name": "DEAL_UF_CRM_1762167836",
+      "label": "Załączniki (linki)",
+      "type": "string",
+      "required": false,
+      "multiple": true
+    },
+    {
+      "name": "section_6875634",
+      "label": "DANE PARTNERA SPRZEDAŻOWEGO",
+      "type": "layout",
+      "required": false,
+      "multiple": false,
+      "layout": "section"
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166239",
+      "label": "Imię i nazwisko partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_1762166257",
+      "label": "Nr. telefonu partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    },
+    {
+      "name": "DEAL_UF_CRM_PARTNER_EMAIL",
+      "label": "E-mail partnera",
+      "type": "string",
+      "required": false,
+      "multiple": false
+    }
+  ]
+}

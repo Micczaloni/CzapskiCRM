@@ -1,0 +1,2 @@
+# Deny web access if this folder is ever mapped as docroot alias
+Require all denied
