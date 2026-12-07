@@ -9,19 +9,20 @@ final class Pipelines
     public static function all(): array
     {
         return [
-            self::p('consulting', 'Consulting', ['Consulting inquiry ·', 'Consulting ·'], 'list', 'featured', 'Consulting', true, true),
-            self::p('workshops', 'Workshops', ['Workshop inquiry ·', 'Workshops ·'], 'list', 'featured', 'Workshops', true, true),
-            self::p('www', 'Website leads', ['WWW ·'], 'list', 'www', 'WWW', false, true),
+            // Pierwszy tytuł = tytuł nowych leadów; kolejne zostają dla zgodności ze starszymi danymi (EN).
+            self::p('consulting', 'Doradztwo', ['Doradztwo ·', 'Consulting inquiry ·', 'Consulting ·'], 'list', 'featured', 'Doradztwo', true, true),
+            self::p('workshops', 'Szkolenia', ['Szkolenia ·', 'Workshop inquiry ·', 'Workshops ·'], 'list', 'featured', 'Szkolenia', true, true),
+            self::p('www', 'Leady ze stron WWW', ['WWW ·'], 'list', 'www', 'WWW', false, true),
             // Legacy / optional pipelines kept for import compatibility (hidden from primary create UI).
             self::p('czyste-powietrze', 'Czyste Powietrze', ['Wypełniony formularz CRM "Czyste Powietrze GA"'], 'checklist', 'more', null, false, false),
             self::p('energetyka', 'Energetyka', ['Wypełniony formularz CRM "Energetyka"', 'Energetyka ·'], 'list', 'more', null, false, false),
             self::p('ai', 'AI', ['Wypełniony formularz CRM "AI GA"', 'AI ·'], 'list', 'more', 'AI', false, false),
             self::p('bse', 'BSE', ['Wypełniony formularz CRM "BSE"'], 'list', 'more', null, false, false),
             self::p('step', 'STEP', ['Wypełniony formularz CRM "STEP"', 'STEP ·'], 'list', 'more', 'STEP', false, false),
-            self::p('inne', 'Other', ['Other ·'], 'list', 'more', 'Other', false, false),
-            self::p('partnerstwo', 'Partnership', ['Partnership inquiry ·'], 'list', 'more', 'Partnership', false, false),
-            self::p('lead-sms', 'SMS leads', ['New SMS lead'], 'list', 'more', 'SMS', false, false),
-            self::p('lead-mail', 'Email leads', ['New email lead'], 'list', 'more', 'Email', false, false),
+            self::p('inne', 'Inne', ['Inne ·', 'Other ·'], 'list', 'more', 'Inne', false, false),
+            self::p('partnerstwo', 'Partnerstwo', ['Partnerstwo ·', 'Partnership inquiry ·'], 'list', 'more', 'Partnerstwo', false, false),
+            self::p('lead-sms', 'Leady SMS', ['New SMS lead'], 'list', 'more', 'SMS', false, false),
+            self::p('lead-mail', 'Leady e-mail', ['New email lead'], 'list', 'more', 'E-mail', false, false),
         ];
     }
 

@@ -142,7 +142,7 @@ final class Forecast
                 $openCount++;
                 $pipelineValue += $val;
                 $weighted += $wVal;
-                $label = StageLabels::format($d['stage_id'] ?? null, $program !== 'all' ? $program : null);
+                $label = StageLabels::format($d['stage_id'] ?? null, $program !== 'all' ? $program : Pipelines::slugForTitle((string) ($d['title'] ?? '')));
                 if (!isset($byStage[$label])) {
                     $byStage[$label] = ['stage' => $label, 'count' => 0, 'value' => 0.0, 'weighted' => 0.0, 'weight' => $w];
                 }

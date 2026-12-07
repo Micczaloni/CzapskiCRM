@@ -393,12 +393,16 @@ export function GlobalSearch() {
     <>
       <button
         type="button"
-        className="crm-btn-ghost !min-h-10 !px-2.5 text-xs sm:!px-3"
+        className="crm-btn-ghost crm-search-trigger !min-h-10 !px-2.5 text-xs sm:!px-3"
         title="Szukaj (Ctrl+K)"
+        aria-label="Szukaj"
         onClick={() => setOpen(true)}
       >
         <span className="hidden sm:inline">Szukaj</span>
-        <span className="sm:hidden" aria-hidden="true">⌕</span>
+        <svg className="sm:hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
         <kbd className="ml-1.5 hidden rounded border border-slate-200 bg-slate-50 px-1 py-0.5 text-[10px] font-medium text-slate-400 lg:inline">
           Ctrl+K
         </kbd>

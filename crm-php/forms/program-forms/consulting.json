@@ -1,12 +1,12 @@
 {
   "slug": "consulting",
   "formId": "consulting",
-  "title": "Consulting",
-  "buttonCaption": "Create lead",
+  "title": "Doradztwo",
+  "buttonCaption": "Utwórz lead",
   "fields": [
     {
       "name": "section_contact",
-      "label": "Contact",
+      "label": "Kontakt",
       "type": "layout",
       "required": false,
       "multiple": false,
@@ -14,35 +14,35 @@
     },
     {
       "name": "CONTACT_NAME",
-      "label": "First name",
+      "label": "Imię",
       "type": "name",
       "required": true,
       "multiple": false
     },
     {
       "name": "CONTACT_LAST_NAME",
-      "label": "Last name",
+      "label": "Nazwisko",
       "type": "string",
       "required": true,
       "multiple": false
     },
     {
       "name": "CONTACT_PHONE",
-      "label": "Phone",
+      "label": "Telefon",
       "type": "phone",
       "required": true,
       "multiple": false
     },
     {
       "name": "CONTACT_EMAIL",
-      "label": "Email",
+      "label": "E-mail",
       "type": "email",
       "required": true,
       "multiple": false
     },
     {
       "name": "section_brief",
-      "label": "Engagement",
+      "label": "Zakres współpracy",
       "type": "layout",
       "required": false,
       "multiple": false,
@@ -50,14 +50,14 @@
     },
     {
       "name": "DEAL_UF_CRM_1762165620",
-      "label": "Need / brief",
+      "label": "Potrzeba / opis",
       "type": "string",
       "required": true,
       "multiple": false
     },
     {
       "name": "DEAL_UF_CRM_1762165628",
-      "label": "Notes",
+      "label": "Uwagi",
       "type": "string",
       "required": false,
       "multiple": false

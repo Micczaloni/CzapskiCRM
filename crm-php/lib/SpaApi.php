@@ -1368,6 +1368,10 @@ final class SpaApi
                 $page = max(1, (int) ($_GET['page'] ?? 1));
                 $perPage = 40;
                 $result = Db::listDealsAdmin($perPage, ($page - 1) * $perPage, $q, $stageFilter, $partnerFilter, '', '', '', true);
+                foreach ($result['rows'] as &$biuroRow) {
+                    $biuroRow['stage_label'] = StageLabels::format((string) ($biuroRow['stage_id'] ?? ''), Pipelines::slugForTitle((string) ($biuroRow['title'] ?? '')));
+                }
+                unset($biuroRow);
                 json_response([
                     'ok' => true,
                     'rows' => $result['rows'],

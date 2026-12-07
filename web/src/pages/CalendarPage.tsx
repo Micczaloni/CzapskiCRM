@@ -127,7 +127,7 @@ export function CalendarPage() {
           how: 'Niebieskie = zadania (klik = zrobione). Zielone = kontakt (link do leada). Terminy ustawiasz w skrzynce WWW albo na karcie.',
         }}
         actions={
-          <div className="flex w-full flex-col gap-2 sm:w-auto sm:flex-row sm:items-center">
+          <div className="crm-cal-nav flex w-full flex-row items-center gap-2 sm:w-auto">
             <button
               type="button"
               className="crm-btn-ghost !min-h-11"

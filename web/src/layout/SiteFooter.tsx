@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import './SiteFooter.css';
+import { useRegistrationOpen } from '../auth/useRegistrationOpen';
 
 function IconChip({ children }: { children: ReactNode }) {
   return <span className="inline-flex items-center gap-2">{children}</span>;
@@ -9,6 +10,7 @@ function IconChip({ children }: { children: ReactNode }) {
 
 export function SiteFooter() {
   const { t } = useTranslation();
+  const registrationOpen = useRegistrationOpen();
 
   return (
     <footer className="forge-site-footer crm-site-footer relative mt-auto shrink-0">
@@ -27,9 +29,11 @@ export function SiteFooter() {
               <li>
                 <Link to="/login">{t('footer.login')}</Link>
               </li>
-              <li>
-                <Link to="/register">{t('footer.createAdmin')}</Link>
-              </li>
+              {registrationOpen ? (
+                <li>
+                  <Link to="/register">{t('footer.createAdmin')}</Link>
+                </li>
+              ) : null}
               <li>
                 <a href="/polityka-prywatnosci">{t('footer.privacy')}</a>
               </li>

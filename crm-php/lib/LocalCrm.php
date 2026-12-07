@@ -48,6 +48,10 @@ final class LocalCrm
         if ($clientName === '') {
             throw new \InvalidArgumentException('Brak klienta');
         }
+        // „Doradztwo ·” → „Doradztwo · Jan Kowalski” (prefiks nadal dopasowuje program).
+        if (str_ends_with($title, ' ·')) {
+            $title .= ' ' . mb_substr($clientName, 0, 120);
+        }
         if ($partner === '' && empty($input['allow_unassigned'])) {
             throw new \InvalidArgumentException('Brak partnera');
         }

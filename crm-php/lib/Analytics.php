@@ -46,7 +46,6 @@ final class Analytics
             }));
         }
 
-        $featuredSlugs = ['czyste-powietrze', 'obrot-energia', 'projekty', 'moj-prad', 'oze', 'transformacja'];
         $byProgram = [];
         foreach (Pipelines::all() as $p) {
             $subset = array_values(array_filter($deals, static fn ($d) => Pipelines::titleMatches($d['title'] ?? null, $p)));
@@ -62,7 +61,7 @@ final class Analytics
                 'open' => $count - $won - $lost,
                 'conversion' => $count ? round(($won / $count) * 1000) / 10 : 0,
             ];
-            if ($count > 0 || in_array($p['slug'], $featuredSlugs, true)) {
+            if ($count > 0 || ($p['group'] ?? '') === 'featured') {
                 $byProgram[] = $row;
             }
         }
@@ -70,7 +69,7 @@ final class Analytics
 
         $byStageMap = [];
         foreach ($deals as $d) {
-            $label = StageLabels::format($d['stage_id'] ?? null, $program !== 'all' ? $program : null);
+            $label = StageLabels::format($d['stage_id'] ?? null, $program !== 'all' ? $program : Pipelines::slugForTitle((string) ($d['title'] ?? '')));
             $byStageMap[$label] = ($byStageMap[$label] ?? 0) + 1;
         }
         arsort($byStageMap);

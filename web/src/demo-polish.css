@@ -1,0 +1,97 @@
+/* Poprawki czytelności i responsywności (ładowane jako ostatnie). */
+
+/* Prosta stopka w zalogowanej aplikacji */
+.crm-app-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem 1.5rem;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+.crm-app-footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.crm-app-footer a:hover { color: #0f172a; }
+html.crm-dark .crm-app-footer { color: #94a3b8; }
+html.crm-dark .crm-app-footer a:hover { color: #f1f5f9; }
+
+/* ── Nagłówek na telefonie: jeden rząd (menu | akcje) ───────────────── */
+@media (max-width: 900px) {
+  html.crm-v2 .crm-slim-topbar-inner {
+    flex-wrap: nowrap !important;
+    gap: 0.5rem !important;
+  }
+  html.crm-v2 .crm-slim-topbar-right {
+    width: auto !important;
+    flex-wrap: nowrap !important;
+    gap: 0.4rem !important;
+  }
+}
+@media (max-width: 640px) {
+  html.crm-v2 .crm-slim-topbar { padding: 0.5rem 0.6rem 0 !important; }
+  html.crm-v2 .crm-slim-topbar-inner { padding: 0.45rem 0.55rem !important; min-height: 0 !important; }
+  html.crm-v2 .crm-slim-topbar-left { flex: 1 1 auto; gap: 0.5rem; }
+  html.crm-v2 .crm-slim-mobile-toggle,
+  html.crm-v2 .notif-bell-btn {
+    width: 2.5rem !important;
+    height: 2.5rem !important;
+    min-width: 2.5rem;
+  }
+  html.crm-v2 .v2-quick-btn { min-height: 2.5rem; padding-inline: 0.75rem !important; }
+}
+@media (max-width: 400px) {
+  /* Na bardzo wąskich ekranach „+ Utwórz” → sam „+” (etykieta dalej w aria-label menu) */
+  html.crm-v2 .v2-quick-btn {
+    font-size: 0 !important;
+    width: 2.5rem;
+    padding: 0 !important;
+    justify-content: center;
+  }
+  html.crm-v2 .v2-quick-btn svg { width: 16px; height: 16px; }
+}
+
+/* ── Skrzynka leadów: filtry na telefonie ─────────────────────────────── */
+@media (max-width: 640px) {
+  .lead-workbench__filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .lead-workbench__filters > .lead-search {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+  .lead-workbench__filters > .lead-select,
+  .lead-workbench__filters > .crm-select-wrap {
+    flex: 0 0 auto;
+    width: 100%;
+    min-width: 0;
+  }
+  .lead-workbench__filters > .lead-clear { width: 100%; }
+  /* przewijane chipy etapów bez paska przewijania */
+  .lead-stage-rail { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .lead-stage-rail::-webkit-scrollbar { display: none; }
+}
+
+/* ── Listy rozwijane: klasa crm-input trafia też na opakowanie → podwójna ramka ── */
+html.crm-v2 .crm-select-wrap.crm-input,
+.crm-select-wrap.crm-input {
+  border: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  min-height: 0 !important;
+}
+html.crm-v2 .crm-select-wrap.crm-input .crm-select-trigger {
+  border-color: var(--v2-line-strong, #d5dee8);
+  border-radius: var(--v2-radius-sm, 0.625rem);
+  min-height: 2.6rem;
+}
+
+/* Calendar: month navigation in one row on phones */
+@media (max-width: 639px) {
+  .crm-cal-nav > button { flex: 1 1 0; min-width: 0; padding-left: 0.5rem; padding-right: 0.5rem; white-space: nowrap; }
+}
+@media (max-width: 639px) {
+  *:has(> .crm-cal-nav) { width: 100%; }
+}

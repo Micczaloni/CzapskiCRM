@@ -216,7 +216,7 @@ export function DealTimelinePanel({
               className="crm-input !min-h-10 text-sm"
               value={note}
               onChange={(e) => setNote(e.target.value)}
-              placeholder="np. umówiony montaż na wtorek…"
+              placeholder="np. umówione spotkanie na wtorek…"
               maxLength={2000}
             />
           </div>

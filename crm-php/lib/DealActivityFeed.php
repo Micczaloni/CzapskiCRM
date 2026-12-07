@@ -66,7 +66,7 @@ final class DealActivityFeed
                 'kind' => 'task',
                 'kind_label' => $status === 'open' ? 'Zadanie otwarte' : 'Zadanie',
                 'title' => (string) ($t['title'] ?? 'Zadanie'),
-                'summary' => !empty($t['due_at']) ? ('Termin: ' . (string) $t['due_at']) : '',
+                'summary' => !empty($t['due_at']) ? ('Termin: ' . (($ts = strtotime((string) $t['due_at'])) ? date('d.m.Y, H:i', $ts) : (string) $t['due_at'])) : '',
                 'by' => (string) ($t['created_by'] ?? $t['assigned_to'] ?? ''),
                 'at' => (string) ($t['created_at'] ?? $t['due_at'] ?? ''),
                 'deletable_id' => null,

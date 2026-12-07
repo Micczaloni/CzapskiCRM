@@ -12,6 +12,8 @@ import './index.css';
 import './skin.css';
 import './skin-v2.css';
 import './ui-polish.css';
+import './demo-polish.css';
+import { bootAutoTranslate } from './i18n/autoTranslate';
 
 document.documentElement.classList.add('crm-v2');
 
@@ -31,3 +33,5 @@ createRoot(root).render(
     </BrowserRouter>
   </StrictMode>
 );
+
+bootAutoTranslate();

@@ -1,33 +1,23 @@
 /**
- * Automatic page translation via Google Website Translator (free widget).
- * Source UI stays Polish — EN is machine-translated in the browser, not hand-maintained.
+ * Przełącznik PL / EN bez zewnętrznych skryptów (zgodny z CSP `script-src 'self'`).
+ *
+ * Źródłowy interfejs jest po polsku. W trybie EN widoczne teksty i atrybuty
+ * (placeholder, title, aria-label) są podmieniane według słownika `en.ts`
+ * — na bieżąco, także po zmianach renderowanych przez React (MutationObserver).
+ * Węzły tekstowe zmieniamy tylko przez `nodeValue`, więc React zachowuje swoje referencje.
  */
+import { EN, EN_PATTERNS } from './en';
 
 const STORAGE_KEY = 'crm_ui_lang';
-const HOST = 'google_translate_element';
+const ATTRS = ['placeholder', 'title', 'aria-label'] as const;
+const SKIP_TAGS = new Set(['SCRIPT', 'STYLE', 'NOSCRIPT', 'TEXTAREA', 'INPUT', 'CODE', 'PRE', 'svg', 'SVG']);
 
 export type UiLang = 'pl' | 'en';
 
-declare global {
-  interface Window {
-    googleTranslateElementInit?: () => void;
-    google?: {
-      translate: {
-        TranslateElement: new (
-          opts: {
-            pageLanguage: string;
-            includedLanguages: string;
-            autoDisplay: boolean;
-            multilanguagePage?: boolean;
-          },
-          elementId: string
-        ) => void;
-      };
-    };
-  }
-}
-
-let loadPromise: Promise<void> | null = null;
+/** Ostatnia wartość zapisana przez tłumacza — żeby nie tłumaczyć własnych zmian w kółko. */
+const lastText = new WeakMap<Text, string>();
+const lastAttr = new WeakMap<Element, Map<string, string>>();
+let observer: MutationObserver | null = null;
 
 export function getUiLang(): UiLang {
   try {
@@ -47,146 +37,134 @@ export function rememberUiLang(lang: UiLang): void {
   }
 }
 
-function writeGoogTransCookie(value: string): void {
-  const host = window.location.hostname;
-  const parts = [`googtrans=${value};path=/`];
-  document.cookie = parts[0]!;
-  if (host && host !== 'localhost') {
-    document.cookie = `googtrans=${value};path=/;domain=.${host}`;
+/** Tłumaczy pojedynczy napis; null = brak tłumaczenia (zostaw oryginał). */
+export function translateString(raw: string): string | null {
+  // Wieloliniowe notatki (np. „Klient: …\nAdres: …”) — każda linia osobno.
+  if (/\n\s*\S/.test(raw.trim()) && EN[raw.replace(/\s+/g, ' ').trim()] === undefined) {
+    let changed = false;
+    const out = raw.split('\n').map((line) => {
+      const t = translateString(line);
+      if (t === null) return line;
+      changed = true;
+      return t;
+    });
+    return changed ? out.join('\n') : null;
   }
-}
-
-function clearGoogTransCookie(): void {
-  const host = window.location.hostname;
-  document.cookie = 'googtrans=;path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT';
-  if (host && host !== 'localhost') {
-    document.cookie = `googtrans=;path=/;domain=.${host};expires=Thu, 01 Jan 1970 00:00:00 GMT`;
-  }
-}
-
-function comboSelect(): HTMLSelectElement | null {
-  return document.querySelector<HTMLSelectElement>('select.goog-te-combo');
-}
-
-function triggerCombo(lang: string): boolean {
-  const select = comboSelect();
-  if (!select) return false;
-  select.value = lang;
-  select.dispatchEvent(new Event('change'));
-  return true;
-}
-
-export function ensureGoogleTranslateHost(): void {
-  if (document.getElementById(HOST)) return;
-  const el = document.createElement('div');
-  el.id = HOST;
-  el.setAttribute('aria-hidden', 'true');
-  el.style.cssText = 'position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;';
-  document.body.appendChild(el);
-}
-
-export function loadGoogleTranslate(): Promise<void> {
-  if (typeof window === 'undefined') return Promise.resolve();
-  if (window.google?.translate?.TranslateElement && comboSelect()) {
-    return Promise.resolve();
-  }
-  if (loadPromise) return loadPromise;
-
-  ensureGoogleTranslateHost();
-
-  loadPromise = new Promise((resolve) => {
-    window.googleTranslateElementInit = () => {
-      try {
-        if (window.google?.translate?.TranslateElement) {
-          new window.google.translate.TranslateElement(
-            {
-              pageLanguage: 'pl',
-              includedLanguages: 'en,pl',
-              autoDisplay: false,
-              multilanguagePage: true,
-            },
-            HOST
-          );
-        }
-      } catch {
-        /* ignore init errors */
+  const norm = raw.replace(/\s+/g, ' ').trim();
+  if (!norm || !/[A-Za-zÀ-žĄĆĘŁŃÓŚŹŻąćęłńóśźż]/.test(norm)) return null;
+  let out: string | undefined = EN[norm];
+  if (out === undefined) {
+    for (const [re, rep] of EN_PATTERNS) {
+      re.lastIndex = 0;
+      if (re.test(norm)) {
+        re.lastIndex = 0;
+        out = typeof rep === 'string' ? norm.replace(re, rep) : norm.replace(re, rep as (...a: string[]) => string);
+        break;
       }
-      resolve();
-    };
-
-    if (document.getElementById('crm-google-translate-script')) {
-      if (window.google?.translate?.TranslateElement) {
-        window.googleTranslateElementInit();
-      }
-      return;
     }
-
-    const script = document.createElement('script');
-    script.id = 'crm-google-translate-script';
-    script.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
-    script.async = true;
-    script.onerror = () => resolve();
-    document.body.appendChild(script);
-  });
-
-  return loadPromise;
+  }
+  if (out === undefined || out === norm) return null;
+  const lead = /^\s*/.exec(raw)?.[0] ?? '';
+  const trail = /\s*$/.exec(raw)?.[0] ?? '';
+  return lead + out + trail;
 }
 
-/** Apply machine translation. Polish = original DOM; English = Google Translate. */
-export async function applyUiLanguage(lang: UiLang): Promise<void> {
-  rememberUiLang(lang);
-  document.documentElement.lang = lang === 'en' ? 'en' : 'pl';
+function skipped(el: Element | null): boolean {
+  for (let e = el; e; e = e.parentElement) {
+    if (SKIP_TAGS.has(e.tagName)) return true;
+    if (e.getAttribute('translate') === 'no' || e.classList.contains('notranslate')) return true;
+    if ((e as HTMLElement).isContentEditable) return true;
+  }
+  return false;
+}
 
-  if (lang === 'pl') {
-    clearGoogTransCookie();
-    writeGoogTransCookie('/pl/pl');
-    if (!triggerCombo('pl') && document.querySelector('html.translated-ltr, html.translated-rtl, .goog-te-banner-frame')) {
-      window.location.reload();
-      return;
+function translateTextNode(n: Text): void {
+  const v = n.nodeValue ?? '';
+  if (lastText.get(n) === v) return;
+  if (skipped(n.parentElement)) return;
+  const t = translateString(v);
+  if (t !== null && t !== v) {
+    lastText.set(n, t);
+    n.nodeValue = t;
+  }
+}
+
+function translateAttrs(el: Element): void {
+  for (const a of ATTRS) {
+    const v = el.getAttribute(a);
+    if (!v) continue;
+    const mem = lastAttr.get(el);
+    if (mem?.get(a) === v) continue;
+    const t = translateString(v);
+    if (t !== null && t !== v) {
+      const m = mem ?? new Map<string, string>();
+      m.set(a, t);
+      lastAttr.set(el, m);
+      el.setAttribute(a, t);
     }
-    // If still translated frames linger, hard reset is safest
-    if (document.documentElement.classList.contains('translated-ltr')) {
-      clearGoogTransCookie();
-      window.location.reload();
-    }
+  }
+}
+
+function translateTree(root: Node): void {
+  if (root.nodeType === Node.TEXT_NODE) {
+    translateTextNode(root as Text);
     return;
   }
-
-  writeGoogTransCookie('/pl/en');
-  await loadGoogleTranslate();
-
-  // Widget combo may appear a tick later
-  const tryEn = () => {
-    if (triggerCombo('en')) return true;
-    return false;
-  };
-
-  if (tryEn()) return;
-
-  await new Promise((r) => setTimeout(r, 400));
-  if (tryEn()) return;
-
-  await new Promise((r) => setTimeout(r, 800));
-  if (!tryEn()) {
-    // Cookie set — reload so Google picks it up
-    window.location.reload();
+  if (root.nodeType !== Node.ELEMENT_NODE) return;
+  const el = root as Element;
+  if (skipped(el)) return;
+  translateAttrs(el);
+  const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+  let n: Node | null;
+  while ((n = walker.nextNode())) {
+    if (n.nodeType === Node.TEXT_NODE) translateTextNode(n as Text);
+    else translateAttrs(n as Element);
   }
 }
 
-/** Call once on app boot (after body exists). */
+function startObserver(): void {
+  if (observer || typeof MutationObserver === 'undefined') return;
+  observer = new MutationObserver((records) => {
+    for (const r of records) {
+      if (r.type === 'characterData') translateTextNode(r.target as Text);
+      else if (r.type === 'attributes') translateAttrs(r.target as Element);
+      else r.addedNodes.forEach((n) => translateTree(n));
+    }
+  });
+  observer.observe(document.body, {
+    subtree: true,
+    childList: true,
+    characterData: true,
+    attributes: true,
+    attributeFilter: [...ATTRS],
+  });
+}
+
+function translateDocumentTitle(): void {
+  const t = translateString(document.title);
+  if (t) document.title = t;
+}
+
+/** Przełącz język. EN → na żywo; powrót do PL → przeładowanie (przywraca oryginalne teksty). */
+export async function applyUiLanguage(lang: UiLang): Promise<void> {
+  rememberUiLang(lang);
+  document.documentElement.lang = lang;
+  if (lang === 'pl') {
+    if (observer) window.location.reload();
+    return;
+  }
+  translateTree(document.body);
+  translateDocumentTitle();
+  startObserver();
+}
+
+/** Wywołaj raz po starcie aplikacji. */
 export function bootAutoTranslate(): void {
   const lang = getUiLang();
-  document.documentElement.lang = lang === 'en' ? 'en' : 'pl';
+  document.documentElement.lang = lang;
   if (lang === 'en') {
-    writeGoogTransCookie('/pl/en');
-    void loadGoogleTranslate().then(() => {
-      setTimeout(() => {
-        if (!triggerCombo('en')) {
-          /* cookie + reload already preferred on first visit */
-        }
-      }, 500);
-    });
-  } else {
-    clearGoogTransCookie();
+    translateTree(document.body);
+    translateDocumentTitle();
+    startObserver();
   }
 }

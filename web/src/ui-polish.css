@@ -268,7 +268,7 @@ html.crm-dark .v2-kpi.animate-pulse > div {
 /* —— Language switcher contrast on immersive auth —— */
 .public-chrome--immersive .lang-switch,
 .public-chrome--immersive [aria-label*='Język'],
-.public-chrome--immersive [aria-label*anguage] {
+.public-chrome--immersive [aria-label*='Language'] {
   color: #e2e8f0;
 }
 

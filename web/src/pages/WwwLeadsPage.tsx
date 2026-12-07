@@ -1000,7 +1000,7 @@ export function ProgramInboxPage() {
                 ) : selected.claim?.active &&
                   selected.claim.by?.toLowerCase() === (user?.email || '').toLowerCase() ? (
                   <p className="www-pane-notice www-pane-notice-info">
-                    Masz ten lead otwarty (soft-lock — inni zobaczą „zajęte”).
+                    Pracujesz nad tym leadem — inni użytkownicy widzą go jako „zajęty”.
                   </p>
                 ) : null}
 

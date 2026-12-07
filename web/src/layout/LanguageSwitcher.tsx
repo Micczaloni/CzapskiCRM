@@ -1,13 +1,9 @@
-import { useEffect, useState } from 'react';
-import { applyUiLanguage, bootAutoTranslate, getUiLang, type UiLang } from '../i18n/autoTranslate';
+import { useState } from 'react';
+import { applyUiLanguage, getUiLang, type UiLang } from '../i18n/autoTranslate';
 
 export function LanguageSwitcher({ className = '' }: { className?: string }) {
   const [lng, setLng] = useState<UiLang>(() => getUiLang());
   const [busy, setBusy] = useState(false);
-
-  useEffect(() => {
-    bootAutoTranslate();
-  }, []);
 
   async function setLang(next: UiLang) {
     if (next === lng || busy) return;

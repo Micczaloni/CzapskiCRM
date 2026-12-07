@@ -24,6 +24,15 @@ function pln(n: number): string {
   return n.toLocaleString('pl-PL', { style: 'currency', currency: 'PLN', maximumFractionDigits: 0 });
 }
 
+const PL_MONTHS = ['styczeń', 'luty', 'marzec', 'kwiecień', 'maj', 'czerwiec', 'lipiec', 'sierpień', 'wrzesień', 'październik', 'listopad', 'grudzień'];
+
+/** '2026-12' → 'grudzień 2026' */
+function monthLabel(ym: string): string {
+  const m = /^(\d{4})-(\d{2})$/.exec(ym);
+  if (!m) return ym;
+  return `${PL_MONTHS[Number(m[2]) - 1] ?? m[2]} ${m[1]}`;
+}
+
 export function ForecastPage() {
   const [program, setProgram] = useState('all');
   const [data, setData] = useState<ForecastData | null>(null);
@@ -51,10 +60,8 @@ export function ForecastPage() {
         actions={
           <Select className="crm-input sm:w-auto" value={program} onChange={(e) => setProgram(e.target.value)}>
             <option value="all">Wszystkie programy</option>
-            <option value="czyste-powietrze">Czyste Powietrze</option>
-            <option value="moj-prad">Mój Prąd</option>
-            <option value="obrot-energia">Obrót energią</option>
-            <option value="projekty">Projekty</option>
+            <option value="consulting">Doradztwo</option>
+            <option value="workshops">Szkolenia</option>
           </Select>
         }
       />
@@ -71,10 +78,10 @@ export function ForecastPage() {
             <div className="crm-card p-4">
               <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Suma w lejku</p>
               <p className="mt-1 text-2xl font-bold text-hub-ink">{pln(data.pipeline_value)}</p>
-              <p className="text-xs text-slate-500">{data.open_count} otwartych</p>
+              <p className="text-xs text-slate-500">{`${data.open_count} otwartych`}</p>
             </div>
             <div className="crm-card p-4">
-              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Wygrane ({data.month})</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Wygrane — {monthLabel(data.month)}</p>
               <p className="mt-1 text-2xl font-bold text-hub-ink">{data.won_count}</p>
               <p className="text-xs text-slate-500">{pln(data.won_value)}</p>
             </div>
@@ -114,7 +121,7 @@ export function ForecastPage() {
                   <li key={p.email} className="flex items-center justify-between gap-3 px-4 py-2.5 text-sm">
                     <span className="min-w-0 truncate text-slate-800">{p.email}</span>
                     <span className="shrink-0 text-xs text-slate-500">
-                      open {p.open} · won {p.won} · {pln(p.weighted)}
+                      {`otwarte: ${p.open} · wygrane: ${p.won} · ${pln(p.weighted)}`}
                     </span>
                   </li>
                 ))}
@@ -132,7 +139,7 @@ export function ForecastPage() {
                       #{d.id} {d.title}
                     </p>
                     <p className="text-xs text-slate-500">
-                      {d.stage} · waga {(d.weight * 100).toFixed(0)}%
+                      {`${d.stage} · waga ${(d.weight * 100).toFixed(0)}%`}
                     </p>
                   </div>
                   <p className="text-sm font-semibold tabular-nums text-hub-dark">

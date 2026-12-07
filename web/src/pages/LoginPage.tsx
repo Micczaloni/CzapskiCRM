@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { api, ApiError, loadCsrf } from '../api/client';
 import { useAuth } from '../auth/AuthProvider';
 import { phpGatePath } from '../auth/sessionGate';
+import { useRegistrationOpen } from '../auth/useRegistrationOpen';
 import { PublicChrome } from '../layout/PublicChrome';
 import '../auth/auth-hero.css';
 export function LoginPage() {
@@ -18,6 +19,7 @@ export function LoginPage() {
   const [forgotMsg, setForgotMsg] = useState<string | null>(null);
   const [showPwd, setShowPwd] = useState(false);
   const [needsSetup, setNeedsSetup] = useState(false);
+  const registrationOpen = useRegistrationOpen();
   const emailInputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -223,12 +225,16 @@ export function LoginPage() {
               ) : null}
 
               <div className="crm-login-card-foot__secondary">
-                <p className="text-slate-500">
-                  {t('login.noAccount')}{' '}
-                  <Link className="font-semibold text-hub underline" to="/register">
-                    {t('login.createAccount')}
-                  </Link>
-                </p>
+                {registrationOpen ? (
+                  <p className="text-slate-500">
+                    {t('login.noAccount')}{' '}
+                    <Link className="font-semibold text-hub underline" to="/register">
+                      {t('login.createAccount')}
+                    </Link>
+                  </p>
+                ) : (
+                  <p className="text-slate-500">{t('login.askAdmin')}</p>
+                )}
                 <a href="/polityka-prywatnosci" className="crm-login-card-foot__muted">
                   {t('login.privacy')}
                 </a>

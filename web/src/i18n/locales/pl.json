@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "CzapskiCRM",
-    "tagline": "Demo CRM sprzedażowego",
+    "tagline": "CRM sprzedażowy",
     "workspace": "Przestrzeń sprzedażowa"
   },
   "lang": {
@@ -15,26 +15,26 @@
     "register": "Rejestracja"
   },
   "footer": {
-    "blurb": "Demo portfolio CRM handlowca: leady, formularze publiczne, role i API PHP. Branding przykładowy — bez prawdziwych klientów.",
+    "blurb": "CRM sprzedażowy: leady z formularzy na stronach, lejek sprzedaży, zadania, role użytkowników i raporty — w jednej aplikacji.",
     "product": "Produkt",
     "login": "Logowanie",
     "createAdmin": "Załóż konto",
     "privacy": "Prywatność",
-    "demoContact": "Kontakt demo",
+    "demoContact": "Kontakt",
     "address": "ul. Przykładowa 1, 00-001 Warszawa",
-    "copyright": "© 2026 CzapskiCRM demo. Licencja MIT.",
+    "copyright": "© 2026 CzapskiCRM · wersja demonstracyjna",
     "privacyPolicy": "Polityka prywatności"
   },
   "login": {
     "eyebrow": "Konto",
     "title": "CzapskiCRM",
-    "lead": "CRM sprzedażowy: leady, kontakty i pipeline w jednym miejscu.",
+    "lead": "Leady, kontakty i lejek sprzedaży w jednym miejscu — z historią każdej rozmowy.",
     "step1": "Leady i kontakty",
-    "step2": "Pipeline i zadania",
+    "step2": "Lejek sprzedaży i zadania",
     "step3": "Historia aktywności",
     "cardTitle": "Logowanie",
-    "cardHint": "Wejdź na konto demo albo załóż nowe.",
-    "visualHint": "Wizualizacja sieci relacji — kontakty, deale i przepływ w pipeline.",
+    "cardHint": "Zaloguj się danymi otrzymanymi od administratora.",
+    "visualHint": "Wizualizacja sieci relacji — kontakty, transakcje i przepływ w lejku.",
     "email": "E-mail",
     "password": "Hasło",
     "passwordPlaceholder": "Twoje hasło",
@@ -47,7 +47,7 @@
     "forgotEmail": "E-mail do resetu",
     "sendReset": "Wyślij link resetu",
     "sending": "Wysyłanie…",
-    "forgotFallback": "W lokalnym demo: załóż nowe konto albo użyj istniejącego.",
+    "forgotFallback": "Jeśli wiadomość nie dotrze, poproś administratora o nowe hasło.",
     "firstTime": "Pierwszy raz?",
     "createAdmin": "Utwórz konto admina",
     "noAccount": "Nie masz konta?",
@@ -65,7 +65,7 @@
     "lead": "Samodzielna rejestracja — bez prośby do admina. Każde nowe konto dostaje rolę administratora (demo lokalne).",
     "leadFirst": "Pierwszy użytkownik w pustej bazie otrzymuje uprawnienia administratora i pełny dostęp do leadów, kanbanu, kontaktów oraz panelu.",
     "step1": "Podaj e-mail i hasło (min. 8 znaków)",
-    "step2": "Opcjonalnie załaduj przykładowe leady w pipeline Consulting i Workshops",
+    "step2": "Opcjonalnie załaduj przykładowe leady w programach Doradztwo i Szkolenia",
     "step3": "Przejdź do pulpitu i rozpocznij pracę",
     "cardTitle": "Rejestracja",
     "cardHint": "Konto administratora — pełny dostęp do CRM na potrzeby testów.",
@@ -76,7 +76,7 @@
     "email": "E-mail",
     "password": "Hasło",
     "passwordPlaceholder": "Min. 8 znaków",
-    "seedDemo": "Załaduj przykładowe leady na moje konto (Consulting i Workshops).",
+    "seedDemo": "Załaduj przykładowe leady na moje konto (Doradztwo i Szkolenia).",
     "submit": "Załóż konto admina i wejdź",
     "submitFirst": "Utwórz admina i wejdź",
     "submitting": "Tworzę konto…",
@@ -87,8 +87,8 @@
     "hasAccount": "Masz już konto?",
     "signIn": "Zaloguj się",
     "closedTitle": "Rejestracja wyłączona",
-    "closedLead": "Self-signup jest wyłączony na tym środowisku (PUBLIC_REGISTER=0). Zaloguj się istniejącym kontem.",
-    "errorGeneric": "Nie udało się utworzyć konta. Sprawdź API (php :8080)."
+    "closedLead": "W tej wersji demonstracyjnej nowe konta zakłada administrator. Zaloguj się danymi, które otrzymałeś.",
+    "errorGeneric": "Nie udało się utworzyć konta. Spróbuj ponownie za chwilę."
   },
   "nav": {
     "ariaApp": "Nawigacja aplikacji",
@@ -240,8 +240,6 @@
     "emptySearch": "Brak wyników dla tego zapytania.",
     "empty": "Brak kontaktów — najpierw utwórz lead.",
     "createLead": "Utwórz lead",
-    "deals_one": "{{count}} lead",
-    "deals_other": "{{count}} leadów",
     "noPhone": "Brak telefonu",
     "noEmail": "Brak e-maila",
     "helpWhy": "Jedna osoba może mieć kilka leadów. Tu szukasz człowieka, nie karty sprzedaży.",
@@ -252,7 +250,11 @@
     "dealsSection": "Powiązane leady",
     "noDeals": "Brak leadów przy tym kontakcie.",
     "rodoExport": "Eksport RODO",
-    "back": "← Kontakty"
+    "back": "← Kontakty",
+    "deals_one": "{{count}} lead",
+    "deals_few": "{{count}} leady",
+    "deals_many": "{{count}} leadów",
+    "deals_other": "{{count}} leadu"
   },
   "help": {
     "aria": "Pomoc na tej stronie",
@@ -305,10 +307,10 @@
     "todoHint": "Generowane automatycznie przez system",
     "yourLeadsLink": "Twoje leady",
     "nothingUrgent": "Nic pilnego — możesz iść do leadów.",
-    "mailTitle": "Poczta CRM (opcjonalnie)",
-    "mailSmtpOff": "Wysyłka z CRM wyłączona (brak SMTP_*). ",
-    "mailImapOff": "Pobieranie ze skrzynki wyłączone (brak IMAP_*). ",
-    "mailOk": "Leady, checklisty i komentarze działają bez poczty. ",
+    "mailTitle": "Poczta e-mail (opcjonalna)",
+    "mailSmtpOff": "W tej wersji wysyłka e-maili z CRM nie jest podłączona. ",
+    "mailImapOff": "",
+    "mailOk": "Leady, zadania i komentarze działają bez poczty — skrzynkę można podłączyć w każdej chwili. ",
     "mailConfig": "Konfiguracja",
     "yourPrograms": "Twoje programy"
   },
@@ -325,16 +327,16 @@
     "sortOldest": "Najstarsze najpierw",
     "sortNewest": "Najnowsze najpierw",
     "consulting": {
-      "eyebrow": "Consulting",
-      "title": "Skrzynka Consulting",
-      "why": "Zgłoszenia doradcze — discovery, oferty i retainery w jednym pipeline.",
+      "eyebrow": "Doradztwo",
+      "title": "Skrzynka: Doradztwo",
+      "why": "Zapytania o doradztwo — pierwsze rozmowy, oferty i stała współpraca w jednym lejku.",
       "how": "Kolejka od najstarszych. Przypisz właściciela, zaloguj rozmowę i ustaw następny kontakt."
     },
     "workshops": {
-      "eyebrow": "Workshops",
-      "title": "Skrzynka Workshops",
-      "why": "Warsztaty firmowe i otwarte — osobny lejek od retainera consultingowego.",
-      "how": "Przełącz zakładki, porównaj pipeline’y. Ustal liczebność grupy, termin i potwierdź rezerwację."
+      "eyebrow": "Szkolenia",
+      "title": "Skrzynka: Szkolenia",
+      "why": "Szkolenia firmowe i otwarte — osobny lejek niż doradztwo.",
+      "how": "Przełącz zakładki, aby porównać lejki. Ustal liczebność grupy, termin i potwierdź rezerwację."
     }
   },
   "notifications": {
@@ -351,7 +353,7 @@
   "programs": {
     "eyebrow": "Tworzenie leadów",
     "title": "Nowy lead z programu",
-    "lead": "Pipeline Consulting i Workshops — przykładowe leady demo oraz zgłoszenia z formularzy publicznych.",
+    "lead": "Programy Doradztwo i Szkolenia — leady dodane ręcznie oraz zgłoszenia z formularzy na stronach.",
     "helpWhy": "Gdy klient dzwoni lub jesteś na spotkaniu — wypełnij wniosek w CRM.",
     "helpHow": "Wybierz program i wypełnij pola. Lead trafia na Twoje konto partnera.",
     "fullForm": "Pełny formularz →"

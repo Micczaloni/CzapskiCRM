@@ -2294,7 +2294,7 @@ export function RodoAdminPage() {
 
 export function BiuroPage() {
   const { user } = useAuth();
-  const [rows, setRows] = useState<{ id: number; title?: string; partner_email?: string; stage_id?: string }[]>([]);
+  const [rows, setRows] = useState<{ id: number; title?: string; partner_email?: string; stage_id?: string; stage_label?: string }[]>([]);
   const [busy, setBusy] = useState<number | null>(null);
   const [users, setUsers] = useState<{ email: string }[]>([]);
   const [error, setError] = useState<string | null>(null);
@@ -2339,7 +2339,7 @@ export function BiuroPage() {
       <PageHeading
         eyebrow="Biuro"
         title="Przydział programów"
-        lead="Leady programów CzapskiCRM bez partnera (historyczne). Nowe zgłoszenia ze stron trafiają od razu do AI / Energetyka."
+        lead="Leady programów CzapskiCRM bez partnera (historyczne). Nowe zgłoszenia ze stron trafiają od razu do właściwego programu."
         help={{
           why: 'Stare leady programów bez handlowca — ręczny przydział.',
           how: 'Filtr „Bez partnera” → wybierz handlowca → „Przypisz”. ROUND-ROBIN: rotacja po aktywnych handlowcach.',
@@ -2429,7 +2429,7 @@ export function BiuroPage() {
                 </Link>
                 <p className="mt-0.5 text-sm text-slate-500">
                   {d.partner_email || 'nieprzypisany'}
-                  {d.stage_id ? ` · ${d.stage_id}` : ''}
+                  {d.stage_id ? ` · ${d.stage_label || d.stage_id}` : ''}
                 </p>
               </div>
               <form
@@ -2891,10 +2891,10 @@ export function FormularzePage() {
       <PageHeading
         eyebrow="Strony WWW"
         title="Kod na strony"
-        lead="Formularze na stronach CzapskiCRM. Legacy /f/www kieruje lead do programu AI lub Energetyka wg domeny."
+        lead="Formularze kontaktowe do osadzenia na stronach WWW. Zgłoszenie trafia od razu do CRM — do programu przypisanego do domeny."
         help={{
-          why: 'Jeden kod na ~40 stron — lead od razu w programie AI / Energetyka z przypisaniem do biura.',
-          how: 'Wklej iframe na stronę AI lub Energetyka. Osobny kod dla Czyste Powietrze na zewnętrznej domenie.',
+          why: 'Jeden kod na wiele stron — lead od razu w CRM, z przypisaniem do właściwego programu i osoby.',
+          how: 'Wklej iframe albo skrypt na stronę. Mapowanie domen ustawiasz w sekcji „Źródła → konta biura”.',
           who: 'Admin może poprawić mapowanie domen; koordynatorzy widzą leady swojego programu.',
         }}
       />
@@ -2905,11 +2905,10 @@ export function FormularzePage() {
       ) : (
         <>
           <div className="crm-card space-y-3 p-5">
-            <h2 className="text-base font-semibold text-hub-ink">1. CzapskiCRM — legacy /f/www (AI + Energetyka)</h2>
+            <h2 className="text-base font-semibold text-hub-ink">1. Uniwersalny formularz kontaktowy</h2>
             <p className="text-sm text-slate-600">
-              Ten sam kod na stronach ze stopki. Lead trafia od razu do programu <strong>AI</strong> lub{' '}
-              <strong>Energetyka</strong> (wg domeny), przypisany do <code>office@example.com</code> /{' '}
-              <code>energy@example.com</code>.
+              Ten sam kod na wszystkich stronach. Lead trafia od razu do programu przypisanego do domeny strony i do
+              wskazanego konta biura.
             </p>
             <pre className="overflow-x-auto rounded-xl bg-slate-50 p-3 text-xs text-slate-800">{universalIframe()}</pre>
             <div className="flex flex-wrap gap-2">
@@ -2924,29 +2923,17 @@ export function FormularzePage() {
               </a>
             </div>
             <p className="text-xs text-slate-500">
-              W iframe dopisz <code>&amp;src=</code> z pełnym adresem strony (hotel, dotacje…), żeby w CRM widać było źródło leada.
+              W iframe dopisz <code>&amp;src=</code> z pełnym adresem strony, żeby w CRM widać było źródło leada.
               Kolor akcentu: <code>&amp;accent=%230066FF</code> (domyślnie zielony CzapskiCRM). Widget: <code>data-accent="#0066FF"</code>.
               Skrypt <code>widget.js</code> sam dokłada <code>src</code>. Adres widać przy leadzie jako „Źródło formularza”.
             </p>
           </div>
 
-          <div className="crm-card space-y-3 p-5">
-            <h2 className="text-base font-semibold text-hub-ink">2. Czyste Powietrze — osobna strona</h2>
-            <pre className="overflow-x-auto rounded-xl bg-slate-50 p-3 text-xs text-slate-800">{`<script src="${data.widgetUrl}"></script>
-<div data-crm-form="czyste-powietrze" data-crm-src="https://TWOJA-DOMENA.pl/kontakt"></div>`}</pre>
-            <div className="flex flex-wrap gap-2">
-              <a className="crm-btn-ghost !min-h-10 text-sm" href="/f/czyste-powietrze?embed=1" target="_blank" rel="noreferrer">
-                Podgląd CP
-              </a>
-            </div>
-          </div>
-
           <div className="crm-card space-y-4 p-5">
             <div>
-              <h2 className="text-base font-semibold text-hub-ink">4. Źródła → konta biura</h2>
+              <h2 className="text-base font-semibold text-hub-ink">2. Źródła → konta biura</h2>
               <p className="mt-1 text-sm text-slate-500">
-                Domyślnie: kategoria <strong>AI</strong> → <code>office@example.com</code>, <strong>Energetyka</strong> →{' '}
-                <code>energy@example.com</code>. Leady trafiają od razu do programu AI / Energetyka.
+                Każdej domenie przypisz konto biura — nowe leady z tej strony trafią od razu do właściwej osoby.
               </p>
             </div>
             {!canEdit ? (
@@ -3026,7 +3013,7 @@ export function FormularzePage() {
                   {sources.length === 0 ? (
                     <tr>
                       <td colSpan={4} className="px-3 py-6 text-center text-slate-500">
-                        Brak źródeł — katalog AI/Energetyka zaseeduje się automatycznie (albo dodaj domenę ręcznie).
+                        Brak źródeł — pojawią się po pierwszym zgłoszeniu ze strony (albo dodaj domenę ręcznie).
                       </td>
                     </tr>
                   ) : null}
@@ -3038,7 +3025,7 @@ export function FormularzePage() {
           <div className="crm-card space-y-3 p-5">
             <h2 className="text-base font-semibold text-hub-ink">3. Formularz per program (opcjonalnie)</h2>
             <p className="text-sm text-slate-500">
-              Bezpośrednio do programu AI, Energetyka lub Czyste Powietrze (zamiast legacy /f/www).
+              Formularz kierujący zgłoszenia bezpośrednio do wybranego programu (np. Doradztwo lub Szkolenia).
             </p>
             <div className="grid gap-3 sm:grid-cols-2">
               <label>

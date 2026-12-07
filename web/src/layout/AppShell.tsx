@@ -6,7 +6,6 @@ import { useAuth } from '../auth/AuthProvider';
 import { GlobalSearch } from './GlobalSearch';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { QuickCreate } from './QuickCreate';
-import { SiteFooter } from './SiteFooter';
 import { SideNav } from './SideNav';
 
 const PAGE_PATHS = [
@@ -316,7 +315,10 @@ export function AppShell() {
           <Outlet />
         </main>
 
-        <SiteFooter />
+        <footer className="crm-app-footer">
+          <span>{t('footer.copyright')}</span>
+          <a href="/polityka-prywatnosci">{t('footer.privacyPolicy')}</a>
+        </footer>
       </div>
     </div>
   );

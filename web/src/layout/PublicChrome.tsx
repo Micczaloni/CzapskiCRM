@@ -6,6 +6,7 @@ import { LanguageSwitcher } from './LanguageSwitcher';
 import { AuthHero } from '../auth/AuthHero';
 import '../auth/auth-hero.css';
 import type { ReactNode } from 'react';
+import { useRegistrationOpen } from '../auth/useRegistrationOpen';
 
 type Props = {
   children: ReactNode;
@@ -16,6 +17,7 @@ type Props = {
 export function PublicChrome({ children, immersive: immersiveProp }: Props) {
   const { t } = useTranslation();
   const loc = useLocation();
+  const registrationOpen = useRegistrationOpen();
   const onLoginRoot = loc.pathname === '/login';
   const onRegister = loc.pathname.startsWith('/register');
   const onReset = loc.pathname.startsWith('/reset-hasla');
@@ -41,7 +43,7 @@ export function PublicChrome({ children, immersive: immersiveProp }: Props) {
           </Link>
           <div className="flex items-center gap-3">
             <LanguageSwitcher />
-            {onLoginRoot ? (
+            {onLoginRoot && !registrationOpen ? null : onLoginRoot ? (
               <Link
                 to="/register"
                 className="text-xs font-semibold uppercase tracking-wider text-hub hover:underline"

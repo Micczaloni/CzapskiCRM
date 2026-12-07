@@ -4,7 +4,7 @@ import pl from './locales/pl.json';
 
 /**
  * UI copy stays Polish in source (pl.json / Polish strings).
- * English is applied by Google Website Translator — not by hand-maintained en.json.
+ * English: słownik PL→EN (i18n/en.ts) stosowany w przeglądarce przez autoTranslate.ts.
  */
 void i18n.use(initReactI18next).init({
   resources: {

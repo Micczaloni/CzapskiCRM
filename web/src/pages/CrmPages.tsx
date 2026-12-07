@@ -76,7 +76,7 @@ export function ContactsPage() {
             A–Z
           </button>
           <button type="button" className={`contacts-chip ${sort === 'deals' ? 'is-active' : ''}`} onClick={() => setSort('deals')}>
-            Leads
+            Liczba leadów
           </button>
         </div>
       </div>
@@ -108,19 +108,19 @@ export function ContactsPage() {
               <div className="contacts-card__top">
                 <span className="contacts-card__id">#{c.id}</span>
                 <span className="contacts-card__badge">
-                  {t((c.deals_count ?? 0) === 1 ? 'contacts.deals_one' : 'contacts.deals_other', {
+                  {t('contacts.deals', {
                     count: c.deals_count ?? 0,
                   })}
                 </span>
               </div>
-              <h2 className="contacts-card__name">{c.name || `Contact #${c.id}`}</h2>
+              <h2 className="contacts-card__name">{c.name || `Kontakt #${c.id}`}</h2>
               <dl className="contacts-card__meta">
                 <div>
-                  <dt>Email</dt>
+                  <dt>E-mail</dt>
                   <dd>{c.email || t('contacts.noEmail')}</dd>
                 </div>
                 <div>
-                  <dt>Phone</dt>
+                  <dt>Telefon</dt>
                   <dd>{c.phone || t('contacts.noPhone')}</dd>
                 </div>
               </dl>
@@ -657,8 +657,8 @@ export function ExportPage() {
     { path: '/api/export/csv', label: 'Wszystkie leady' },
     { path: '/api/export/csv?incomplete=1', label: 'Nieukończone checklisty' },
     { path: '/api/export/csv?ankieta_pending=1', label: 'Brak ankiety cz.2' },
-    { path: '/api/export/csv?pipeline=consulting', label: 'Consulting' },
-    { path: '/api/export/csv?pipeline=workshops', label: 'Workshops' },
+    { path: '/api/export/csv?pipeline=consulting', label: 'Doradztwo' },
+    { path: '/api/export/csv?pipeline=workshops', label: 'Szkolenia' },
     { path: '/api/export/activities', label: 'Aktywności' },
     { path: '/api/export/audit', label: 'Historia zmian', adminOnly: true },
   ];
@@ -818,10 +818,12 @@ export function AnalyticsPage() {
           <div className="crm-card overflow-hidden p-0">
             <ul className="divide-y divide-slate-50">
               {data.byProgram.map((p) => (
-                <li key={p.label} className="px-5 py-3.5 text-sm">
+                <li key={p.label} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-5 py-3.5 text-sm">
                   <span className="font-semibold text-hub-ink">{p.label}</span>
                   <span className="text-slate-500">
-                    : {p.count} (W {p.won} / O {p.lost})
+                    leady: <b className="font-semibold text-slate-700">{p.count}</b> · wygrane:{' '}
+                    <b className="font-semibold text-emerald-700">{p.won}</b> · odrzucone:{' '}
+                    <b className="font-semibold text-rose-700">{p.lost}</b>
                   </span>
                 </li>
               ))}
