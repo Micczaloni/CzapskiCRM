@@ -6,6 +6,8 @@ Czysta kopia portfolio: bez danych klientów, bez sekretów, bez nazw prawdziwyc
 **EN:** Sales CRM demo — React + TypeScript UI and a PHP 8 + SQLite API.  
 Sanitized portfolio snapshot: no customer data, no secrets, no real company names.
 
+**Live demo:** https://test.stworzmystrone.pl — login on request; UI language switch PL / EN in the top bar.
+
 > Not a production system. Anyone can self-register at `/register` as admin (demo). Set `PUBLIC_REGISTER=0` to disable.
 
 ## Stack
